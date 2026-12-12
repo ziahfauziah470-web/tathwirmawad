@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Modul Interaktif Bahasa Arab Kelas VII MTs – Bab 5: الأعمال اليومية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --green:#0f6b4f; --green2:#1b8f6a; --mint:#e3f4ec; --amber:#f4b53f; --amber2:#fff2d4;
+  --ink:#1f2a2e; --muted:#5c6b70; --bg:#fbf7ee; --card:#ffffff; --line:#e4dccb;
+  --ok:#1b8f4a; --okbg:#e3f6e9; --bad:#c0392b; --badbg:#fde8e5; --blue:#2c6fbb; --blueb:#e6f0fb;
+  --ar:'Amiri','Noto Naskh Arabic','Traditional Arabic','Scheherazade New',serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{margin:0;font-family:'Nunito',system-ui,Segoe UI,Roboto,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;font-size:16px}
+.ar{font-family:var(--ar);direction:rtl;font-size:1.55em;line-height:2;text-align:right}
+.ar-c{text-align:center}
+h1,h2,h3{line-height:1.25;margin:0 0 .5em}
+a{color:var(--green)}
+/* nav */
+nav{position:sticky;top:0;z-index:50;background:var(--green);box-shadow:0 2px 8px rgba(0,0,0,.15)}
+nav .in{max-width:1100px;margin:auto;display:flex;gap:4px;overflow-x:auto;padding:6px 10px;scrollbar-width:thin}
+nav a{color:#e9fff6;text-decoration:none;white-space:nowrap;padding:7px 12px;border-radius:999px;font-weight:700;font-size:.88rem}
+nav a:hover,nav a.on{background:var(--amber);color:#3d2b00}
+#pbar{height:4px;background:#0b4f3a}#pbar i{display:block;height:100%;width:0;background:var(--amber);transition:width .3s}
+/* hero */
+.hero{background:linear-gradient(135deg,#0f6b4f 0%,#1b8f6a 60%,#2fa57f 100%);color:#fff;padding:46px 18px 70px;position:relative;overflow:hidden}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(circle at 85% 20%,rgba(244,181,63,.35),transparent 40%),radial-gradient(circle at 10% 90%,rgba(255,255,255,.12),transparent 40%)}
+.hero .in{max-width:1100px;margin:auto;position:relative;display:grid;grid-template-columns:1.3fr 1fr;gap:24px;align-items:center}
+.hero .tag{display:inline-block;background:rgba(255,255,255,.18);padding:4px 14px;border-radius:999px;font-weight:700;font-size:.85rem;margin-bottom:12px}
+.hero h1{font-size:2rem;font-weight:800}
+.hero .ar{font-size:3.2rem;color:var(--amber);text-align:left;direction:rtl;line-height:1.5;margin:6px 0}
+.hero p{margin:.3em 0;opacity:.95}
+.scene{background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.3);border-radius:24px;padding:18px;text-align:center;font-size:2.4rem;letter-spacing:6px}
+.scene small{display:block;font-size:.8rem;letter-spacing:0;margin-top:8px;opacity:.9}
+@media(max-width:760px){.hero .in{grid-template-columns:1fr}.hero h1{font-size:1.5rem}.hero .ar{font-size:2.4rem}}
+/* layout */
+main{max-width:1100px;margin:-40px auto 40px;padding:0 14px;position:relative}
+section{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:26px 24px;margin-bottom:24px;box-shadow:0 4px 14px rgba(60,50,20,.06)}
+section>h2{font-size:1.5rem;color:var(--green);display:flex;align-items:center;gap:10px;border-bottom:3px solid var(--amber);padding-bottom:8px;margin-bottom:16px}
+section>h2 .ico{font-size:1.5rem}
+h3{color:var(--green);font-size:1.15rem;margin-top:1.3em}
+.lead{color:var(--muted)}
+.grid2{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+@media(max-width:760px){.grid2,.grid3{grid-template-columns:1fr}section{padding:20px 14px}}
+.box{border-radius:14px;padding:14px 16px;margin:12px 0;border:1px solid}
+.box.info{background:var(--blueb);border-color:#b9d3f1}
+.box.tip{background:var(--amber2);border-color:#f2d48a}
+.box.ok{background:var(--okbg);border-color:#a9dbb8}
+.box.val{background:var(--mint);border-color:#a9d9c4}
+.box b.t{display:block;margin-bottom:4px}
+table{border-collapse:collapse;width:100%;font-size:.95rem}
+th,td{border:1px solid var(--line);padding:8px 10px;vertical-align:top}
+th{background:var(--green);color:#fff;text-align:left}
+td.ar,th.ar{font-size:1.35rem;line-height:1.7}
+tr:nth-child(even) td{background:#fcfaf4}
+.tablewrap{overflow-x:auto}
+/* buttons */
+button,.btn{font-family:inherit;cursor:pointer;border:0;border-radius:12px;padding:9px 16px;font-weight:700;font-size:.95rem;background:var(--green);color:#fff;transition:.15s}
+button:hover{background:var(--green2);transform:translateY(-1px)}
+button.sec{background:#fff;color:var(--green);border:2px solid var(--green)}
+button.am{background:var(--amber);color:#3d2b00}
+button:disabled{opacity:.5;cursor:not-allowed;transform:none}
+.row{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+/* flashcards */
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(190px,1fr));gap:14px}
+.fc{perspective:900px;height:245px;cursor:pointer}
+.fc .face{position:absolute;inset:0;backface-visibility:hidden;border-radius:18px;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:10px;text-align:center;transition:transform .5s;border:2px solid var(--line)}
+.fc{position:relative}
+.fc .front{background:linear-gradient(160deg,#fff,var(--mint))}
+.fc .back{background:linear-gradient(160deg,var(--amber2),#fff);transform:rotateY(180deg)}
+.fc.flip .front{transform:rotateY(-180deg)}.fc.flip .back{transform:rotateY(0)}
+.fc .emo{font-size:3rem}.fc .face .sc{width:100%}
+.fc .ar{font-size:1.45rem;line-height:1.7;text-align:center}
+.fc .hint{font-size:.72rem;color:var(--muted)}
+.spk{position:absolute;top:8px;right:8px;background:#fff;color:var(--green);border:1px solid var(--line);padding:2px 8px;font-size:.9rem;border-radius:10px;z-index:2}
+/* family */
+.fam{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:12px}
+.fam .p{border:2px solid var(--line);border-radius:16px;padding:10px 12px;background:#fff}
+.fam .p .pr{display:flex;justify-content:space-between;align-items:center;gap:6px;border-bottom:1px dashed var(--line);padding:4px 0}
+.fam .p .pr:last-child{border:0}
+.fam .p .ar{font-size:1.35rem;line-height:1.6;cursor:pointer}
+.fam .p small{color:var(--muted)}
+/* concept map */
+.cmap{display:flex;flex-direction:column;align-items:center;gap:10px}
+.cm{padding:10px 18px;border-radius:14px;font-weight:800;text-align:center}
+.cm.root{background:var(--green);color:#fff;font-size:1.1rem}
+.cm.l1{background:var(--amber);color:#3d2b00}
+.cm.l2{background:var(--mint);border:2px solid var(--green2);color:var(--green);font-weight:700;font-size:.9rem}
+.cmrow{display:flex;gap:12px;flex-wrap:wrap;justify-content:center}
+.cmcol{display:flex;flex-direction:column;gap:6px;align-items:center}
+.arrow{color:var(--green);font-size:1.4rem;line-height:1}
+/* reading text */
+.reading{background:#fffdf6;border:3px double var(--green2);border-radius:16px;padding:12px 18px}
+.reading .s{display:block;padding:2px 8px;border-radius:10px;cursor:pointer;transition:.15s}
+.reading .s:hover{background:var(--amber2)}
+.reading .s.sel{background:var(--amber2);outline:2px solid var(--amber)}
+#trbox{min-height:54px;background:var(--blueb);border:1px solid #b9d3f1;border-radius:12px;padding:10px 14px;margin-top:10px}
+/* quiz */
+.q{border:1px solid var(--line);border-radius:14px;padding:14px;margin:12px 0;background:#fff}
+.q .qt{font-weight:700;margin-bottom:8px}
+.q .qt .ar{font-weight:400;display:block}
+.q .qt .no{display:inline-block;background:var(--green);color:#fff;border-radius:50%;width:26px;height:26px;text-align:center;line-height:26px;font-size:.85rem;margin-right:6px}
+.opts{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+@media(max-width:600px){.opts{grid-template-columns:1fr}}
+.opt{border:2px solid var(--line);background:#fff;color:var(--ink);text-align:left;padding:9px 12px;border-radius:12px;font-weight:600}
+.opt.ar{text-align:right;font-weight:400;font-size:1.35rem;line-height:1.7;padding:4px 14px}
+.opt:hover{border-color:var(--green2);background:var(--mint);transform:none}
+.opt.sel{border-color:var(--blue);background:var(--blueb)}
+.opt.right{border-color:var(--ok)!important;background:var(--okbg)!important}
+.opt.wrong{border-color:var(--bad)!important;background:var(--badbg)!important}
+.fb{margin-top:8px;font-size:.92rem;display:none;padding:8px 12px;border-radius:10px}
+.fb.ok{display:block;background:var(--okbg);color:#14532d}
+.fb.no{display:block;background:var(--badbg);color:#7a1d12}
+.score{display:inline-block;background:var(--amber2);border:2px solid var(--amber);border-radius:999px;padding:4px 16px;font-weight:800;color:#3d2b00;margin:6px 0}
+/* tf */
+.tf{display:flex;gap:8px}
+.tf button{background:#fff;color:var(--ink);border:2px solid var(--line);flex:0 0 auto}
+.tf button.ar{font-family:var(--ar);font-size:1.3rem;padding:2px 18px}
+.tf button.right{background:var(--okbg);border-color:var(--ok)}
+.tf button.wrong{background:var(--badbg);border-color:var(--bad)}
+/* builder */
+.ans{min-height:58px;border:2px dashed var(--green2);border-radius:14px;padding:8px;display:flex;flex-wrap:wrap;gap:8px;direction:rtl;background:#f7fcf9;margin:8px 0}
+.bank{display:flex;flex-wrap:wrap;gap:8px;direction:rtl;margin:8px 0}
+.chip{font-family:var(--ar);font-size:1.4rem;line-height:1.5;background:#fff;color:var(--ink);border:2px solid var(--green2);border-radius:12px;padding:2px 14px;cursor:pointer}
+.chip:hover{background:var(--amber2);transform:none}
+.chip.used{opacity:.25;pointer-events:none}
+/* match / select */
+select,textarea,input[type=text]{font-family:inherit;font-size:1rem;border:2px solid var(--line);border-radius:10px;padding:7px 10px;background:#fff;max-width:100%}
+select.ok{border-color:var(--ok);background:var(--okbg)}select.no{border-color:var(--bad);background:var(--badbg)}
+textarea{width:100%;min-height:110px}
+textarea.ar{font-family:var(--ar);font-size:1.4rem;direction:rtl}
+.reveal{display:none;margin-top:8px}.reveal.show{display:block}
+/* conj explorer */
+.pron{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0}
+.pron button{background:#fff;color:var(--green);border:2px solid var(--green2);font-family:var(--ar);font-size:1.25rem;padding:0 16px}
+.pron button.on{background:var(--green);color:#fff}
+.conjout{background:var(--mint);border-radius:16px;padding:12px;text-align:center;border:2px solid var(--green2)}
+.conjout .ar{font-size:2.6rem;text-align:center;line-height:1.5}
+.conjout .pre{color:#d6361f}.conjout .suf{color:#d6361f}
+.red{color:#d6361f}
+.rub td:first-child{font-weight:700}
+.chk label{display:block;padding:6px 8px;border-radius:8px;cursor:pointer}.chk label:hover{background:var(--mint)}
+.scene2{font-size:2.6rem;text-align:center;background:linear-gradient(160deg,#fff7df,#e8f6ef);border:2px solid var(--line);border-radius:20px;padding:16px;line-height:1.7}
+.scene2 small{font-size:.85rem;color:var(--muted);display:block}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:20px 14px 40px}
+.pill{display:inline-block;background:var(--mint);color:var(--green);font-weight:800;border-radius:999px;padding:2px 12px;font-size:.8rem}
+.cover{position:relative;background:linear-gradient(160deg,#0b4f3a 0%,#0f6b4f 45%,#1b8f6a 100%);color:#fff;overflow:hidden;padding:34px 18px 0}
+.cover:before{content:"";position:absolute;inset:0;opacity:.14;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64'%3E%3Cg fill='none' stroke='%23fff' stroke-width='1.5'%3E%3Crect x='14' y='14' width='36' height='36'/%3E%3Crect x='14' y='14' width='36' height='36' transform='rotate(45 32 32)'/%3E%3C/g%3E%3C/svg%3E")}
+.cover .cin{position:relative;max-width:1100px;margin:auto;display:grid;grid-template-columns:1fr 1.15fr;gap:20px;align-items:center}
+.cover .badge{display:inline-block;background:var(--amber);color:#3d2b00;font-weight:800;border-radius:999px;padding:5px 16px;font-size:.85rem;letter-spacing:.5px}
+.cover h1{font-size:2.3rem;font-weight:800;margin:14px 0 4px;line-height:1.15}
+.cover .bab{display:inline-block;background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.35);border-radius:20px;padding:6px 22px;margin:10px 0}
+.cover .bab .ar{font-size:2.6rem;color:var(--amber);text-align:center;line-height:1.5}
+.cover .meta{font-size:.92rem;opacity:.95;margin-top:10px}
+.cover .meta div{margin:2px 0}
+.cover .go{display:inline-block;margin-top:16px;background:var(--amber);color:#3d2b00;text-decoration:none;font-weight:800;padding:11px 24px;border-radius:999px;box-shadow:0 4px 0 #c88a14}
+.cover .go:hover{transform:translateY(-2px)}
+.cover svg{width:100%;height:auto;display:block;filter:drop-shadow(0 8px 14px rgba(0,0,0,.25))}
+.coverwave{display:block;width:100%;height:50px;margin-top:-4px}
+@media(max-width:820px){.cover .cin{grid-template-columns:1fr}.cover h1{font-size:1.7rem}}
+section{position:relative;overflow:hidden}
+section:before{content:"";position:absolute;left:0;right:0;top:0;height:8px;background:repeating-linear-gradient(90deg,var(--green) 0 14px,var(--amber) 14px 28px)}
+.illus{border:3px solid var(--line);border-radius:20px;overflow:hidden;background:#fff;margin:12px 0}
+.illus svg{width:100%;height:auto;display:block}
+.fc .sc svg{width:100%;height:112px;border-radius:12px;display:block}
+.fam .av{display:flex;align-items:center;gap:8px}.fam .av svg{width:60px;height:60px;flex:none;border-radius:50%;background:var(--mint)}
+.cvav svg{width:200px;height:120px}
+.svgtxt{font-family:'Amiri',serif}
+.roomhit{cursor:pointer}.roomhit:hover rect.rf{filter:brightness(1.06)}
+@media print{nav,#pbar,button{display:none}section{box-shadow:none;break-inside:avoid}}
+</style>
+</head>
+<body>
+
+
+
+<header class="cover" id="sampul"><div class="cin">
+  <div>
+    <span class="badge">MODUL INTERAKTIF • FASE D</span>
+    <h1>Maharah Qira'ah &amp; Kitabah<br>Bahasa Arab Kelas VII MTs</h1>
+    <div class="bab"><div class="ar ar-c">الْأَعْمَالُ الْيَوْمِيَّةُ</div><div style="text-align:center;font-weight:700">Bab 5 · Kegiatan Sehari-hari</div></div>
+    <div class="meta">
+      <div>📘 Berbasis buku Bahasa Arab Kelas VII MTs (Kemenag RI) &amp; CP KMA 2025</div>
+      <div>💚 Tema KBC: Cinta Diri dan Sesama</div>
+      <div>✍️ Disusun oleh: <b>Nur Afifah</b></div>
+      <div>🎓 Dosen Pengampu: <b>Dr. Ahmad Musthofa, M.Pd.I</b></div>
+    </div>
+    <a class="go" href="#identitas">Mulai Belajar ↓</a>
+  </div>
+  <div id="coverArt"></div>
+</div>
+<svg class="coverwave" viewBox="0 0 1200 50" preserveAspectRatio="none"><path d="M0 30 Q150 0 300 25 T600 25 T900 25 T1200 20 V50 H0Z" fill="#fbf7ee"/></svg>
+</header>
+<nav><div class="in" id="nav">
+  <a href="#identitas">Identitas</a><a href="#cp">CP &amp; TP</a><a href="#peta">Peta Konsep</a>
+  <a href="#mufradat">Mufradat</a><a href="#tarkib">Tarkib</a><a href="#qiraah">Qira'ah</a>
+  <a href="#kitabah">Kitabah</a><a href="#evaluasi">Evaluasi</a><a href="#refleksi">Refleksi</a><a href="#pustaka">Pustaka</a>
+</div><div id="pbar"><i></i></div></nav>
+
+<main>
+
+<section id="identitas">
+  <h2><span class="ico">🧭</span>Identitas &amp; Petunjuk Penggunaan Modul</h2>
+  <div class="tablewrap"><table>
+    <tr><th style="width:32%">Komponen</th><th>Keterangan</th></tr>
+    <tr><td>Mata pelajaran</td><td>Bahasa Arab (Madrasah Tsanawiyah)</td></tr>
+    <tr><td>Kelas / Fase</td><td>VII / Fase D</td></tr>
+    <tr><td>Bab / Tema</td><td>Bab 5 – <span class="ar" style="font-size:1.2rem;display:inline">الْأَعْمَالُ الْيَوْمِيَّةُ</span> (Kegiatan Sehari-hari)</td></tr>
+    <tr><td>Fokus keterampilan</td><td><b>Maharah Qira'ah</b> (membaca–memirsa) dan <b>Maharah Kitabah</b> (menulis–mempresentasikan)</td></tr>
+    <tr><td>Unsur bahasa</td><td>Mufradat kegiatan harian &amp; anggota keluarga; <i>fi'l mudhari'</i> sesuai <i>dhamir</i>; kata tanya <span class="ar" style="font-size:1.2rem;display:inline">مَاذَا</span></td></tr>
+    <tr><td>Alokasi waktu usulan</td><td>4 pertemuan × 2 JP (±2 × 40 menit)</td></tr>
+    <tr><td>Sumber utama</td><td>Buku Bahasa Arab Kelas VII MTs, Bab 5, hlm. 106–124 (Kementerian Agama RI)</td></tr>
+  </table></div>
+  <div class="grid2">
+    <div class="box info"><b class="t">📌 Cara belajar</b>
+      1) Baca CP &amp; tujuan. 2) Pelajari mufradat dan tarkib. 3) Baca teks dan kerjakan latihan qira'ah. 4) Latihan kitabah. 5) Kerjakan evaluasi akhir dan refleksi.</div>
+    <div class="box tip"><b class="t">💡 Tips interaktif</b>
+      Klik kartu untuk membaliknya, klik 🔊 untuk mendengar lafal (butuh suara Arab di perangkat), klik kalimat di teks untuk melihat terjemahan, dan tekan tombol <i>Periksa</i> untuk umpan balik langsung.</div>
+  </div>
+  <div class="box val"><b class="t">💚 Nilai Kurikulum Berbasis Cinta</b>
+  Tema ini mengajak peserta didik mencintai diri dan sesama: berbakti dan membantu pekerjaan di rumah, serta membiasakan akhlak positif (syukur, sabar, kreatif, produktif, jujur) dan menjauhi sifat tercela.</div>
+</section>
+
+<section id="cp">
+  <h2><span class="ico">🎯</span>Capaian Pembelajaran &amp; Tujuan Pembelajaran</h2>
+  <h3>A. Capaian Pembelajaran (CP) Fase D – Kelas VII</h3>
+  <div class="box info"><b class="t">Landasan penetapan</b>
+    <ul style="margin:4px 0 0 18px;padding:0">
+      <li><b>KMA Nomor 1503 Tahun 2025</b> (perubahan atas KMA 450 Tahun 2024) tentang pedoman implementasi kurikulum madrasah.</li>
+      <li><b>Keputusan Dirjen Pendidikan Islam Nomor 9941 Tahun 2025</b> (28 November 2025) tentang CP Mata Pelajaran PAI dan Bahasa Arab pada Madrasah.</li>
+      <li><b>Keputusan Dirjen Pendidikan Islam Nomor 6077 Tahun 2025</b> tentang Panduan Kurikulum Berbasis Cinta (KBC): CP Bahasa Arab Fase D/MTs dipetakan pada tiga elemen (Menyimak–Berbicara, Membaca–Memirsa, Menulis–Mempresentasikan) dan lima tema KBC.</li>
+    </ul></div>
+  <div class="box val"><b class="t">Rumusan CP Fase D (kelas VII–IX) yang relevan dengan modul ini</b>
+    Pada akhir Fase D peserta didik memahami informasi tersurat dan tersirat dari teks visual atau multimodal (elemen <b>Membaca–Memirsa</b>), serta menyampaikan gagasan secara tertulis maupun lisan melalui paragraf sederhana dalam berbagai jenis teks yang terstruktur (elemen <b>Menulis–Mempresentasikan</b>). Kedua elemen memakai struktur gramatikal yang sama, antara lain kalimat nominal, kalimat verbal, bilangan, perubahan bentuk kata (<i>tasrif</i>), kata perintah, <i>kana</i> beserta isim dan khabarnya, <i>mashdar</i>, <i>isim maushul</i>, dan <i>isim tafdhil</i>, dengan tema antara lain keluarga/rumah, kegiatan sehari-hari, hobi, pekerjaan, kesehatan, hari besar Islam, pariwisata, alam, dan lingkungan.</div>
+  <div class="tablewrap"><table>
+    <tr><th style="width:24%">Elemen CP</th><th style="width:38%">Fokus CP Fase D</th><th>Penerapan pada Bab 5 (kelas VII)</th></tr>
+    <tr><td><b>Membaca–Memirsa</b><br><span class="ar" style="font-size:1.1rem">الْقِرَاءَةُ</span></td><td>Memahami informasi tersurat dan tersirat dari teks tertulis, visual, atau multimodal bertema kehidupan sehari-hari.</td><td>Membaca teks <span class="ar" style="font-size:1.1rem;display:inline">أَعْضَاءُ أُسْرَتِي</span> (<i>kalimat verbal &amp; tasrif fi'l mudhari'</i>), menjawab pertanyaan, dan memirsa gambar kegiatan keluarga.</td></tr>
+    <tr><td><b>Menulis–Mempresentasikan</b><br><span class="ar" style="font-size:1.1rem">الْكِتَابَةُ</span></td><td>Menyampaikan gagasan tertulis dan lisan melalui paragraf sederhana yang terstruktur.</td><td>Menyusun kalimat, menerjemahkan, menganalisis, menulis paragraf tentang kegiatan keluarga, lalu mempresentasikannya.</td></tr>
+    <tr><td><b>Tema KBC</b></td><td>Cinta Diri dan Sesama</td><td>Berbakti dan membantu keluarga, serta berakhlak positif (syukur, sabar, jujur, produktif).</td></tr>
+  </table></div>
+  
+
+  <h3>B. Tujuan Pembelajaran (TP) &amp; Indikator</h3>
+  <div class="tablewrap"><table>
+    <tr><th style="width:6%">TP</th><th style="width:38%">Tujuan Pembelajaran</th><th>Indikator (bukti dalam modul)</th><th style="width:14%">Elemen</th></tr>
+    <tr><td>1</td><td>Menghafal dan memahami mufradat kegiatan sehari-hari dan anggota keluarga untuk menunjang pemahaman bacaan.</td><td>Mencocokkan 12 kegiatan &amp; 20 kosakata keluarga dengan artinya (Latihan M1–M2).</td><td>Qira'ah</td></tr>
+    <tr><td>2</td><td>Membaca nyaring teks <span class="ar" style="font-size:1.1rem;display:inline">أَعْضَاءُ أُسْرَتِي</span> dengan lafal dan intonasi yang benar.</td><td>Membaca per kalimat, menggunakan tombol 🔊, dan menyalin makna kalimat.</td><td>Qira'ah</td></tr>
+    <tr><td>3</td><td>Mengidentifikasi informasi tersurat dalam teks (identitas, pekerjaan, kegiatan keluarga).</td><td>Menjawab 10 pernyataan benar/salah (صح/خطأ) dan 10 pertanyaan teks (Latihan Q1–Q2).</td><td>Qira'ah</td></tr>
+    <tr><td>4</td><td>Menganalisis teks visual (gambar) dan menyampaikan hasil pengamatannya.</td><td>Mendeskripsikan gambar suasana belajar &amp; makan keluarga (Latihan K6, memirsa).</td><td>Qira'ah–Memirsa</td></tr>
+    <tr><td>5</td><td>Menggunakan <i>fi'l mudhari'</i> dengan tanda <i>dhamir</i> yang tepat (أ، ت، ي، ن).</td><td>Memilih bentuk fi'l yang benar dan memperbaiki kesalahan (Latihan K2–K3).</td><td>Kitabah</td></tr>
+    <tr><td>6</td><td>Menyusun kata menjadi kalimat dan menerjemahkan kalimat sederhana ke bahasa Arab.</td><td>Menyusun 6 kalimat dan menerjemahkan 5 kalimat (Latihan K1, K4).</td><td>Kitabah</td></tr>
+    <tr><td>7</td><td>Menganalisis kalimat sederhana (mubtada', khabar, maf'ul) dan menulis paragraf pendek tentang kegiatan keluarga, lalu mempresentasikannya.</td><td>Analisis kalimat (K5) dan paragraf ≥ 5 kalimat dengan rubrik (K6).</td><td>Kitabah–Presentasi</td></tr>
+  </table></div>
+
+  <h3>C. Alur Kegiatan (usulan 4 pertemuan)</h3>
+  <div class="grid2">
+    <div class="box ok"><b class="t">Pertemuan 1 – Mufradat</b>Mengenal kosakata kegiatan harian &amp; anggota keluarga; mencocokkan gambar–kata.</div>
+    <div class="box ok"><b class="t">Pertemuan 2 – Tarkib</b>Fi'l mudhari' dan dhamir; kata tanya <span class="ar" style="font-size:1.1rem;display:inline">مَاذَا</span>; latihan memilih bentuk yang benar.</div>
+    <div class="box ok"><b class="t">Pertemuan 3 – Qira'ah</b>Membaca teks, memirsa gambar, menjawab pertanyaan.</div>
+    <div class="box ok"><b class="t">Pertemuan 4 – Kitabah &amp; Evaluasi</b>Menyusun kalimat, menulis paragraf, presentasi, evaluasi, refleksi.</div>
+  </div>
+</section>
+
+<section id="peta">
+  <h2><span class="ico">🗺️</span>Peta Konsep Bab 5</h2>
+  <div class="cmap">
+    <div class="cm root">الْأَعْمَالُ الْيَوْمِيَّةُ · Kegiatan Sehari-hari</div>
+    <div class="arrow">↓</div>
+    <div class="cmrow">
+      <div class="cmcol"><div class="cm l1">Mufradat</div><div class="cm l2">Kegiatan harian (أَقْرَأُ، أَكْتُبُ…)</div><div class="cm l2">Anggota keluarga (أَبٌ، أُمٌّ…)</div></div>
+      <div class="cmcol"><div class="cm l1">Tarkib</div><div class="cm l2">Fi'l mudhari' &amp; dhamir</div><div class="cm l2">Kata tanya مَاذَا</div></div>
+      <div class="cmcol"><div class="cm l1">Qira'ah</div><div class="cm l2">Teks أَعْضَاءُ أُسْرَتِي</div><div class="cm l2">Memirsa gambar</div></div>
+      <div class="cmcol"><div class="cm l1">Kitabah</div><div class="cm l2">Menyusun &amp; menerjemah</div><div class="cm l2">Paragraf &amp; presentasi</div></div>
+    </div>
+  </div>
+</section>
+
+<section id="mufradat">
+  <h2><span class="ico">🧠</span>Materi 1 – Mufradat (Kosakata)</h2>
+  <p class="lead">Klik kartu untuk melihat arti. Klik 🔊 untuk mendengar lafalnya.</p>
+
+  <h3>A. Kegiatan Sehari-hari <span class="ar" style="font-size:1.2rem;display:inline">الْأَعْمَالُ الْيَوْمِيَّةُ</span></h3>
+  <div class="cards" id="actCards"></div>
+
+  <h3>B. Anggota Keluarga <span class="ar" style="font-size:1.2rem;display:inline">أَفْرَادُ الْأُسْرَةِ</span></h3>
+  <p class="lead">Klik kata Arab untuk mendengar lafalnya.</p>
+  <div class="fam" id="famGrid"></div>
+
+  <h3>Latihan M1 – Cocokkan kegiatan dengan artinya</h3>
+  <div id="m1"></div>
+  <div class="row"><button onclick="checkMatch('m1')">Periksa</button><button class="sec" onclick="resetMatch('m1')">Ulangi</button><span class="score" id="m1s" style="display:none"></span></div>
+
+  <h3>Latihan M2 – Pilihan ganda kosakata keluarga</h3>
+  <div id="m2"></div>
+  <span class="score" id="m2s">Skor: 0/0</span>
+</section>
+
+<section id="tarkib">
+  <h2><span class="ico">🧩</span>Materi 2 – Tarkib: Fi'l Mudhari' &amp; Kata Tanya مَاذَا</h2>
+  <div class="box info"><b class="t">Fi'l Mudhari' (<span class="ar" style="display:inline;font-size:1.2rem">الْفِعْلُ الْمُضَارِعُ</span>)</b>
+    Kata kerja yang menyatakan pekerjaan yang <b>sedang</b> atau <b>akan</b> dilakukan. Selalu diawali salah satu huruf tambahan <b>ya' (ي), ta' (ت), hamzah (أ), atau nun (ن)</b> sebagai tanda pelaku.</div>
+
+  <h3>Penjelajah Konjugasi</h3>
+  <p class="lead">Pilih kata kerja dan dhamir; huruf pertanda pelaku ditandai merah.</p>
+  <div class="row"><label>Kata kerja: <select id="cvSel"></select></label></div>
+  <div class="pron" id="pronBtns"></div>
+  <div class="conjout"><div class="cvav" id="cvAv" style="display:flex;justify-content:center"></div><div class="ar" id="cvOut">—</div><div id="cvMean" class="lead"></div><div id="cvNote" style="font-size:.9rem"></div>
+    <button class="sec" onclick="speak(document.getElementById('cvOut').textContent)">🔊 Dengar</button></div>
+
+  <h3>Tabel Perincian Dhamir</h3>
+  <div class="tablewrap"><table>
+    <tr><th>Dhamir</th><th>Fi'l Mudhari'</th><th>Tanda</th><th>Arti (contoh: عَمِلَ)</th></tr>
+    <tr><td class="ar">هُوَ</td><td class="ar"><span class="red">يَ</span>فْعَلُ</td><td>ي di depan</td><td>Dia (lk) sedang bekerja</td></tr>
+    <tr><td class="ar">هِيَ</td><td class="ar"><span class="red">تَ</span>فْعَلُ</td><td>ت di depan</td><td>Dia (pr) sedang bekerja</td></tr>
+    <tr><td class="ar">أَنْتَ</td><td class="ar"><span class="red">تَ</span>فْعَلُ</td><td>ت di depan</td><td>Kamu (lk) sedang bekerja</td></tr>
+    <tr><td class="ar">أَنْتِ</td><td class="ar"><span class="red">تَ</span>فْعَل<span class="red">ِينَ</span></td><td>ت di depan + ـِينَ di belakang</td><td>Kamu (pr) sedang bekerja</td></tr>
+    <tr><td class="ar">أَنَا</td><td class="ar"><span class="red">أَ</span>فْعَلُ</td><td>أ di depan</td><td>Saya sedang bekerja</td></tr>
+    <tr><td class="ar">نَحْنُ</td><td class="ar"><span class="red">نَ</span>فْعَلُ</td><td>ن di depan</td><td>Kita/kami sedang bekerja</td></tr>
+  </table></div>
+
+  <div class="grid2">
+    <div class="box tip"><b class="t">✅ Benar vs ❌ Salah</b>
+      <div class="ar" style="font-size:1.4rem;line-height:1.9">❌ أَنَا تَذْهَبُ ← ✅ أَنَا <span class="red">أَ</span>ذْهَبُ<br>❌ أَنْتَ أَذْهَبُ ← ✅ أَنْتَ <span class="red">تَ</span>ذْهَبُ<br>❌ أَنْتِ تَذْهَبُ ← ✅ أَنْتِ <span class="red">تَ</span>ذْهَب<span class="red">ِينَ</span><br>❌ نَحْنُ تَذْهَبُ ← ✅ نَحْنُ <span class="red">نَ</span>ذْهَبُ</div></div>
+    <div class="box info"><b class="t">❓ Kata tanya <span class="ar" style="display:inline;font-size:1.2rem">مَاذَا</span></b>
+      Menanyakan pekerjaan yang dilakukan atau objek yang dikerjakan.
+      <div class="ar" style="font-size:1.3rem;line-height:1.9">مَاذَا تَعْمَلُ؟ ← أَنَا أَقْرَأُ.<br>مَاذَا تَقْرَأُ؟ ← أَنَا أَقْرَأُ الْجَرِيدَةَ.</div>
+      <small>"Apa yang kamu kerjakan?" → "Saya sedang membaca." / "Apa yang kamu baca?" → "Saya membaca koran."</small></div>
+  </div>
+  <h3>Tabel 12 Fi'l Mudhari' (sesuai buku)</h3>
+  <div class="tablewrap"><table id="verbTable"></table></div>
+</section>
+
+<section id="qiraah">
+  <h2><span class="ico">📖</span>Maharah Qira'ah – Membaca &amp; Memirsa</h2>
+  <div class="box val"><b class="t">TP 2, 3, 4</b>Membaca teks dengan lafal benar, mengidentifikasi informasi tersurat, dan menganalisis teks visual.</div>
+
+  <h3>Memirsa dulu: Foto Keluarga Faruq</h3>
+  <p class="lead">Klik tiap anggota keluarga untuk mendengar sebutannya.</p>
+  <div class="illus" id="familyArt"></div>
+  <h3>Rumah Faruq <span class="ar" style="display:inline;font-size:1.3rem">بَيْتُ فَارُوق</span></h3>
+  <p class="lead">Klik ruangan untuk mendengar namanya. Kamu akan bertemu ruangan ini di dalam teks.</p>
+  <div class="illus" id="houseArt"></div>
+  <h3>Teks Bacaan: <span class="ar" style="display:inline;font-size:1.4rem">أَعْضَاءُ أُسْرَتِي</span></h3>
+  <p class="lead">Ilustrasi cerita: sehari bersama keluarga Faruq. Klik panel untuk mendengar keterangannya.</p>
+  <div class="illus" id="storyArt"></div>
+  <div class="row">
+    <button class="sec" onclick="toggleHarakat()" id="hbtn">Sembunyikan harakat</button>
+    <button class="sec" onclick="readAll()">🔊 Bacakan semua</button>
+    <button class="sec" onclick="stopSpeak()">⏹ Berhenti</button>
+    <span class="pill">Klik kalimat → terjemahan</span>
+  </div>
+  <div class="reading ar" id="readText"></div>
+  <div id="trbox"><i>Terjemahan kalimat yang kamu pilih akan tampil di sini.</i></div>
+
+  <h3>Latihan Q1 – Pilih (ص) jika benar, (خ) jika salah</h3>
+  <p class="lead">Dasarkan jawabanmu pada teks di atas.</p>
+  <div id="q1"></div><span class="score" id="q1s">Skor: 0/0</span>
+
+  <h3>Latihan Q2 – Jawablah pertanyaan sesuai teks</h3>
+  <p class="lead">Jawab dengan kalimat Arab sederhana di kertas atau buku catatanmu, lalu klik "Lihat contoh jawaban" untuk memeriksa.</p>
+  <div id="q2"></div>
+
+  <h3>Latihan Q3 – Memirsa gambar <span class="ar" style="display:inline;font-size:1.3rem">مُشَاهَدَةُ الصُّورَةِ</span></h3>
+  <div class="illus" id="sceneArt"></div>
+  <ol>
+    <li>Amati gambar di atas, lalu tulis/ucapkan <b>apa yang kamu lihat</b> (siapa, sedang apa, di mana).</li>
+    <li>Susun <b>5 kalimat Arab</b> tentang gambar (bisa memakai: <span class="ar" style="font-size:1.1rem;display:inline">يَكْتُبُ / تَكْتُبُ / تَشْرَبُ / نَأْكُلُ / يَقْرَأُ</span>).</li>
+    <li>Buat <b>dialog sederhana</b> antar dua anak tentang kegiatan mereka.</li>
+  </ol>
+  <div class="box tip"><b class="t">Contoh kalimat</b><div class="ar" style="font-size:1.3rem;line-height:1.9">الْوَلَدُ يَشْرَبُ الْحَلِيبَ. • الْبِنْتُ تَكْتُبُ الدَّرْسَ. • نَحْنُ نَأْكُلُ الطَّعَامَ.</div></div>
+</section>
+
+<section id="kitabah">
+  <h2><span class="ico">✍️</span>Maharah Kitabah – Menulis &amp; Mempresentasikan</h2>
+
+  <h3>K1 – Susun kata menjadi kalimat yang berguna</h3>
+  <p class="lead">Klik kata pada <b>bank kata</b> secara berurutan; klik kata di kotak jawaban untuk menghapusnya.</p>
+  <div id="k1"></div>
+  <span class="score" id="k1s">Skor: 0/0</span>
+
+  <h3>K2 – Lengkapi dengan fi'l mudhari' yang tepat</h3>
+  <div id="k2"></div><span class="score" id="k2s">Skor: 0/0</span>
+
+  <h3>K3 – Temukan dan perbaiki kesalahan</h3>
+  <div id="k3"></div><span class="score" id="k3s">Skor: 0/0</span>
+
+  <h3>K4 – Terjemahkan ke bahasa Arab</h3>
+  <p class="lead">Tulis jawabanmu pada kotak, lalu bandingkan dengan contoh. Boleh ada variasi jawaban yang benar.</p>
+  <div id="k4"></div>
+
+  <h3>K5 – Analisis kalimat sederhana</h3>
+  <div class="box info"><b class="t">Contoh analisis</b>
+    <div class="ar ar-c" style="font-size:1.6rem">مَحْمُودٌ يَقْرَأُ الْجَرِيدَةَ</div>
+    <ol>
+      <li>Artinya: <i>Mahmud sedang membaca koran.</i></li>
+      <li><span class="ar" style="display:inline;font-size:1.2rem">مَحْمُودٌ</span> = nama laki-laki (dhamir <span class="ar" style="display:inline;font-size:1.1rem">هُوَ</span>), berkedudukan sebagai <b>mubtada'</b> (subjek).</li>
+      <li><span class="ar" style="display:inline;font-size:1.2rem">يَقْرَأُ</span> = fi'l mudhari' dengan pelaku "dia (lk)", ditandai ya' di awal; berkedudukan sebagai <b>khabar</b> (predikat).</li>
+      <li><span class="ar" style="display:inline;font-size:1.2rem">الْجَرِيدَةَ</span> = nama benda mu'annats (ada ta' marbuthah), harakat akhir fathah karena menjadi <b>maf'ul</b> (objek).</li>
+    </ol></div>
+  <p><b>Tugas:</b> analisis dua kalimat berikut dengan cara yang sama.</p>
+  <div id="k5"></div>
+
+  <h3>K6 – Menulis paragraf &amp; presentasi</h3>
+  <div class="box tip"><b class="t">Perintah</b>Berbicaralah tentang <span class="ar" style="display:inline;font-size:1.2rem">«مِنْ يَوْمِيَّاتِ الْأُسْرَةِ»</span> dengan menulis <b>paling sedikit lima kalimat</b> (target 50 kata) memakai mufradat dan fi'l mudhari' Bab 5, lalu presentasikan di depan kelas.</div>
+  <textarea class="ar" id="k6txt" placeholder="اُكْتُبْ هُنَا… (tulis di sini)" oninput="countWords()"></textarea>
+  <div class="row"><span class="pill" id="wc">0 kata</span><span class="pill" id="sc">0 kalimat</span><button class="sec" onclick="speak(document.getElementById('k6txt').value)">🔊 Dengar tulisanku</button></div>
+  <h3>Rubrik penilaian mandiri (skor 1–4)</h3>
+  <div class="tablewrap"><table class="rub">
+    <tr><th>Aspek</th><th>4 (Sangat baik)</th><th>3 (Baik)</th><th>2 (Cukup)</th><th>1 (Perlu bimbingan)</th><th style="width:90px">Nilaiku</th></tr>
+    <tr><td>Kesesuaian isi</td><td>Seluruh kalimat sesuai tema</td><td>Sebagian besar sesuai</td><td>Sebagian kecil sesuai</td><td>Tidak sesuai</td><td><select class="rubsel"><option>1</option><option>2</option><option>3</option><option>4</option></select></td></tr>
+    <tr><td>Mufradat</td><td>Tepat &amp; bervariasi</td><td>Tepat, kurang variasi</td><td>Beberapa keliru</td><td>Banyak keliru</td><td><select class="rubsel"><option>1</option><option>2</option><option>3</option><option>4</option></select></td></tr>
+    <tr><td>Fi'l mudhari' &amp; dhamir</td><td>Semua sesuai pelaku</td><td>1–2 kesalahan</td><td>3–4 kesalahan</td><td>&gt; 4 kesalahan</td><td><select class="rubsel"><option>1</option><option>2</option><option>3</option><option>4</option></select></td></tr>
+    <tr><td>Ejaan &amp; harakat</td><td>Benar semua</td><td>1–2 kesalahan</td><td>3–4 kesalahan</td><td>&gt; 4 kesalahan</td><td><select class="rubsel"><option>1</option><option>2</option><option>3</option><option>4</option></select></td></tr>
+    <tr><td>Presentasi lisan</td><td>Lancar, lafal &amp; intonasi tepat</td><td>Cukup lancar</td><td>Terbata-bata</td><td>Perlu dibantu</td><td><select class="rubsel"><option>1</option><option>2</option><option>3</option><option>4</option></select></td></tr>
+  </table></div>
+  <div class="row" style="margin-top:8px"><button onclick="rubricCalc()">Hitung nilai</button><span class="score" id="rubOut" style="display:none"></span></div>
+</section>
+
+<section id="evaluasi">
+  <h2><span class="ico">🏁</span>Evaluasi Akhir</h2>
+  <div class="box info"><b class="t">Petunjuk</b>Bagian A terdiri dari 20 soal pilihan ganda (skor 5 per soal = 100). Pilih satu jawaban per soal, lalu tekan <b>Kirim jawaban</b>. Bagian B (uraian) dinilai guru/dosen dengan rubrik.</div>
+  <h3>Kisi-kisi</h3>
+  <div class="tablewrap"><table>
+    <tr><th>Indikator</th><th>Nomor soal</th><th>Jumlah</th></tr>
+    <tr><td>Memahami mufradat kegiatan &amp; keluarga (TP 1)</td><td>1–5</td><td>5</td></tr>
+    <tr><td>Menggunakan fi'l mudhari' sesuai dhamir (TP 5)</td><td>6–11</td><td>6</td></tr>
+    <tr><td>Mengidentifikasi informasi tersurat dalam teks (TP 2–3)</td><td>12–18</td><td>7</td></tr>
+    <tr><td>Menyusun kalimat yang benar (TP 6)</td><td>19–20</td><td>2</td></tr>
+  </table></div>
+  <h3>A. Pilihan Ganda</h3>
+  <div id="ev"></div>
+  <div class="row"><button class="am" onclick="submitEval()">Kirim jawaban</button><button class="sec" onclick="resetEval()">Ulangi</button></div>
+  <div id="evRes" style="display:none" class="box ok"></div>
+
+  <h3>B. Uraian</h3>
+  <div class="q"><div class="qt"><span class="no">1</span>Terjemahkan ke bahasa Indonesia: <span class="ar">كُلَّ يَوْمٍ، نَحْنُ نَجْلِسُ فِي غُرْفَةِ الْجُلُوسِ وَنَأْكُلُ فِي غُرْفَةِ الْأَكْلِ.</span></div>
+    <button class="sec" onclick="tg(this)">Lihat kunci</button><div class="reveal">Setiap hari, kami duduk di ruang tamu/ruang keluarga dan makan di ruang makan.</div></div>
+  <div class="q"><div class="qt"><span class="no">2</span>Tulislah 5 kalimat bahasa Arab tentang kegiatan keluargamu sehari-hari (gunakan minimal tiga fi'l mudhari' yang berbeda dhamir).</div>
+    <button class="sec" onclick="tg(this)">Lihat pedoman skor</button><div class="reveal">Skor maks. 25: 5 kalimat × 5 poin (isi sesuai tema 1, mufradat 1, fi'l-dhamir 2, ejaan 1). Tiga dhamir berbeda wajib muncul.</div></div>
+  <div class="q"><div class="qt"><span class="no">3</span>Ubahlah menjadi fi'l mudhari' yang sesuai: <span class="ar">أَنْتِ (طَبَخَ) الطَّعَامَ — نَحْنُ (قَرَأَ) الْقُرْآنَ</span></div>
+    <button class="sec" onclick="tg(this)">Lihat kunci</button><div class="reveal ar" style="font-size:1.3rem">أَنْتِ تَطْبُخِينَ الطَّعَامَ — نَحْنُ نَقْرَأُ الْقُرْآنَ</div></div>
+</section>
+
+<section id="refleksi">
+  <h2><span class="ico">🌙</span>Muhasabah &amp; Refleksi</h2>
+  <p class="lead">Centang pernyataan yang sudah kamu capai setelah mempelajari bab ini.</p>
+  <div class="chk box val">
+    <label><input type="checkbox"> Saya dapat membaca teks tentang keluarga dengan lafal dan intonasi yang baik.</label>
+    <label><input type="checkbox"> Saya hafal dan mampu mengucapkan mufradat kegiatan harian &amp; anggota keluarga.</label>
+    <label><input type="checkbox"> Saya dapat memahami isi teks dan menjawab pertanyaan sesuai teks.</label>
+    <label><input type="checkbox"> Saya dapat menulis kalimat/paragraf sederhana dengan fi'l mudhari' yang tepat.</label>
+    <label><input type="checkbox"> Saya dapat mempresentasikan tulisan saya di depan kelas.</label>
+    <label><input type="checkbox"> Saya mulai membantu pekerjaan di rumah dengan ikhlas dan jujur.</label>
+  </div>
+  <div class="box tip"><b class="t">🌱 Pesan Kurikulum Berbasis Cinta</b>Cinta kepada keluarga diwujudkan dalam tindakan: membantu ibu, menyelesaikan tugas, dan berkata jujur. Mari jadikan rumah tempat penuh kasih sayang dan kebersamaan.</div>
+  <h3>Rekap Skor Latihanmu</h3>
+  <div id="recap" class="box info">Kerjakan latihan untuk melihat rekap.</div>
+</section>
+
+<section id="pustaka">
+  <h2><span class="ico">📚</span>Daftar Pustaka</h2>
+  <ol>
+    <li>Kementerian Agama Republik Indonesia. <i>Bahasa Arab Kelas VII MTs</i>, Bab 5: الأعمال اليومية, hlm. 106–124. Jakarta: Kemenag RI. (Sumber utama kosakata, teks bacaan, dan latihan.)</li>
+    <li>Kementerian Agama RI. Keputusan Menteri Agama Nomor 1503 Tahun 2025 (perubahan atas KMA 450 Tahun 2024) tentang pedoman implementasi kurikulum madrasah.</li>
+    <li>Direktorat Jenderal Pendidikan Islam. Keputusan Dirjen Pendis Nomor 9941 Tahun 2025 tentang Capaian Pembelajaran PAI dan Bahasa Arab pada Madrasah.</li>
+    <li>Direktorat Jenderal Pendidikan Islam. Keputusan Dirjen Pendis Nomor 6077 Tahun 2025 tentang Panduan Kurikulum Berbasis Cinta, Lampiran 1 (Pemetaan CP dan Tema KBC).</li>
+  </ol>
+  
+</section>
+</main>
+<footer>Modul Interaktif Bahasa Arab Kelas VII MTs · Bab 5 · Maharah Qira'ah &amp; Kitabah</footer>
+
+<script>
+/* ===== utilities ===== */
+const HAR=/[ً-ْٰ]/g;
+const isAr=s=>/[؀-ۿ]/.test(s);
+const strip=s=>s.replace(HAR,'').replace(/[ٱأإآ]/g,'ا').replace(/\s+/g,' ').trim();
+const shuffle=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a};
+const $=id=>document.getElementById(id);
+const scores={};
+function setScore(id,got,total,label){scores[id]={got,total,label};recap();progress()}
+function recap(){const k=Object.keys(scores);if(!k.length)return;
+  let g=0,t=0;let h='<table><tr><th>Latihan</th><th>Skor</th></tr>';
+  k.forEach(i=>{const s=scores[i];g+=s.got;t+=s.total;h+=`<tr><td>${s.label}</td><td>${s.got} / ${s.total}</td></tr>`});
+  h+=`<tr><td><b>Total</b></td><td><b>${g} / ${t} (${t?Math.round(g/t*100):0}%)</b></td></tr></table>`;$('recap').innerHTML=h}
+function progress(){const n=Object.keys(scores).length;$('pbar').firstElementChild.style.width=Math.min(100,n/11*100)+'%'}
+function tg(b){b.nextElementSibling.classList.toggle('show')}
+let synth=window.speechSynthesis;
+function speak(t){if(!synth){alert('Perangkat ini tidak mendukung suara.');return}
+  synth.cancel();const u=new SpeechSynthesisUtterance(t);u.lang='ar-SA';u.rate=.8;
+  const v=synth.getVoices().find(v=>v.lang&&v.lang.startsWith('ar'));if(v)u.voice=v;synth.speak(u)}
+function stopSpeak(){if(synth)synth.cancel()}
+
+/* ===== data ===== */
+const ACT=[
+ ['أَجْلِسُ عَلَى الْكُرْسِيِّ','Saya duduk di kursi','🪑'],
+ ['أَكْتُبُ الدَّرْسَ','Saya menulis pelajaran','✍️'],
+ ['أَقْرَأُ الْجَرِيدَةَ','Saya membaca koran','📰'],
+ ['أَشْرَبُ الْحَلِيبَ','Saya minum susu','🥛'],
+ ['أَطْبُخُ الرُّزَّ','Saya memasak nasi','🍚'],
+ ['أُعِدُّ الطَّعَامَ','Saya menyiapkan makanan','🍽️'],
+ ['أُسَاعِدُ أُمِّي','Saya membantu ibuku','🤝'],
+ ['أَسْكُنُ فِي الْبَيْتِ','Saya tinggal di rumah','🏠'],
+ ['أَعْمَلُ فِي الْمَطْبَخِ','Saya bekerja di dapur','👩‍🍳'],
+ ['أَغْسِلُ الْمَلَابِسَ','Saya mencuci pakaian','🧺'],
+ ['آكُلُ الْخُبْزَ','Saya makan roti','🍞'],
+ ['أَدْرُسُ الْفِقْهَ','Saya belajar fikih','📚']
+];
+const FAM=[
+ [['جَدٌّ','Kakek'],['جَدَّةٌ','Nenek']],
+ [['أَبٌ','Ayah'],['أُمٌّ','Ibu']],
+ [['عَمٌّ','Paman (dari ayah)'],['عَمَّةٌ','Bibi (dari ayah)']],
+ [['خَالٌ','Paman (dari ibu)'],['خَالَةٌ','Bibi (dari ibu)']],
+ [['أَخٌ','Saudara laki-laki'],['أُخْتٌ','Saudara perempuan']],
+ [['أَخٌ كَبِيرٌ','Kakak laki-laki'],['أُخْتٌ كَبِيرَةٌ','Kakak perempuan']],
+ [['أَخٌ صَغِيرٌ','Adik laki-laki'],['أُخْتٌ صَغِيرَةٌ','Adik perempuan']],
+ [['ابْنٌ','Anak laki-laki'],['بِنْتٌ','Anak perempuan']],
+ [['سِبْطٌ','Cucu laki-laki'],['سِبْطَةٌ','Cucu perempuan']],
+ [['زَوْجٌ','Suami'],['زَوْجَةٌ','Istri']]
+];
+const VERBS=[ // [meaning, أنا, أنتَ, أنتِ, هو, هي, نحن]
+ ['Bekerja','أَعْمَلُ','تَعْمَلُ','تَعْمَلِينَ','يَعْمَلُ','تَعْمَلُ','نَعْمَلُ'],
+ ['Menulis','أَكْتُبُ','تَكْتُبُ','تَكْتُبِينَ','يَكْتُبُ','تَكْتُبُ','نَكْتُبُ'],
+ ['Membaca','أَقْرَأُ','تَقْرَأُ','تَقْرَئِينَ','يَقْرَأُ','تَقْرَأُ','نَقْرَأُ'],
+ ['Makan','آكُلُ','تَأْكُلُ','تَأْكُلِينَ','يَأْكُلُ','تَأْكُلُ','نَأْكُلُ'],
+ ['Minum','أَشْرَبُ','تَشْرَبُ','تَشْرَبِينَ','يَشْرَبُ','تَشْرَبُ','نَشْرَبُ'],
+ ['Duduk','أَجْلِسُ','تَجْلِسُ','تَجْلِسِينَ','يَجْلِسُ','تَجْلِسُ','نَجْلِسُ'],
+ ['Belajar','أَدْرُسُ','تَدْرُسُ','تَدْرُسِينَ','يَدْرُسُ','تَدْرُسُ','نَدْرُسُ'],
+ ['Menyiapkan','أُعِدُّ','تُعِدُّ','تُعِدِّينَ','يُعِدُّ','تُعِدُّ','نُعِدُّ'],
+ ['Membantu','أُسَاعِدُ','تُسَاعِدُ','تُسَاعِدِينَ','يُسَاعِدُ','تُسَاعِدُ','نُسَاعِدُ'],
+ ['Memasak','أَطْبُخُ','تَطْبُخُ','تَطْبُخِينَ','يَطْبُخُ','تَطْبُخُ','نَطْبُخُ'],
+ ['Tinggal','أَسْكُنُ','تَسْكُنُ','تَسْكُنِينَ','يَسْكُنُ','تَسْكُنُ','نَسْكُنُ'],
+ ['Mencuci','أَغْسِلُ','تَغْسِلُ','تَغْسِلِينَ','يَغْسِلُ','تَغْسِلُ','نَغْسِلُ']
+];
+const PR=['أَنَا','أَنْتَ','أَنْتِ','هُوَ','هِيَ','نَحْنُ'];
+const PRN=['Saya','Kamu (lk)','Kamu (pr)','Dia (lk)','Dia (pr)','Kami/Kita'];
+
+/* ===== reading text: [arabic, indonesian] ===== */
+const TEXT=[
+ ['هٰذِهِ صُورَةُ أُسْرَتِي. أُسْرَتِي كَبِيرَةٌ.','Ini foto keluargaku. Keluargaku besar.'],
+ ['هٰذَا أَنَا. وَهٰذَا أَبِي. وَهٰذِهِ أُمِّي. وَذٰلِكَ أَخِي. وَتِلْكَ أُخْتِي. وَهٰذَا جَدِّي. وَهٰذِهِ جَدَّتِي.','Ini aku. Ini ayahku. Ini ibuku. Itu saudara laki-lakiku. Itu saudara perempuanku. Ini kakekku. Ini nenekku.'],
+ ['اِسْمِي فَارُوقْ. أَنَا أَسْكُنُ فِي شَارِعِ بَاتُوبَارَا ٤٥ مَالَانْج.','Namaku Faruq. Aku tinggal di Jalan Batubara 45, Malang.'],
+ ['وَأَنَا أَدْرُسُ فِي الْفَصْلِ السَّابِعِ مِنَ الْمَدْرَسَةِ الثَّانَوِيَّةِ الْحُكُومِيَّةِ ١ مَالَانْج.','Aku belajar di kelas VII Madrasah Tsanawiyah Negeri 1 Malang.'],
+ ['وَأَبِي اِسْمُهُ تَوْفِيق هِدَايَة. هُوَ مُدَرِّس اللُّغَةِ الْعَرَبِيَّةِ فِي الْمَدْرَسَةِ الثَّانَوِيَّةِ الْحُكُومِيَّةِ ٣ مَالَانْج.','Ayahku bernama Taufiq Hidayah. Ia guru bahasa Arab di Madrasah Tsanawiyah Negeri 3 Malang.'],
+ ['وَأُمِّي اِسْمُهَا سِيتِي سَارَة. هِيَ رَبَّةُ الْبَيْتِ.','Ibuku bernama Siti Sarah. Ia ibu rumah tangga.'],
+ ['وَأَخِي الْكَبِيرُ اِسْمُهُ حُسَيْن. هُوَ يَدْرُسُ فِي الْفَصْلِ الثَّامِنِ مِنَ الْمَدْرَسَةِ الثَّانَوِيَّةِ الْحُكُومِيَّةِ ٣ مَالَانْج.','Kakak laki-lakiku bernama Husain. Ia belajar di kelas VIII Madrasah Tsanawiyah Negeri 3 Malang.'],
+ ['وَأُخْتِي الصَّغِيرَةُ اِسْمُهَا نَجْمَة. هِيَ تَدْرُسُ فِي الْفَصْلِ السَّادِسِ مِنَ الْمَدْرَسَةِ الاِبْتِدَائِيَّةِ الْحُكُومِيَّةِ ١ مَالَانْج.','Adik perempuanku bernama Najmah. Ia belajar di kelas VI Madrasah Ibtidaiyah Negeri 1 Malang.'],
+ ['وَأَمَّا جَدِّي فَهُوَ طَبِيبٌ فِي مُسْتَشْفَى «سَيْفُ الْأَنْوَارِ» فِي مَدِينَةِ مَالَانْج. وَاسْمُهُ تَوْفِيق حُسَيْن. وَجَدَّتِي رَبَّةُ الْبَيْتِ كَذٰلِكَ.','Adapun kakekku, ia dokter di Rumah Sakit "Saiful Anwar" di kota Malang, bernama Taufiq Husain. Nenekku juga ibu rumah tangga.'],
+ ['كُلَّ يَوْمٍ، نَحْنُ نَجْلِسُ فِي غُرْفَةِ الْجُلُوسِ وَنَأْكُلُ فِي غُرْفَةِ الْأَكْلِ. وَأُمِّي تَطْبُخُ الطَّعَامَ فِي الْمَطْبَخِ.','Setiap hari kami duduk di ruang keluarga dan makan di ruang makan. Ibuku memasak makanan di dapur.'],
+ ['وَعِنْدَنَا خَادِمَةٌ تُسَاعِدُ أُمِّي عَلَى الطَّبْخِ وَإِعْدَادِ الطَّعَامِ.','Kami punya seorang pembantu yang membantu ibuku memasak dan menyiapkan makanan.'],
+ ['وَبَعْدَ صَلَاةِ الْمَغْرِبِ، نَحْنُ نَقْرَأُ الْقُرْآنَ الْكَرِيمَ.','Setelah salat Magrib, kami membaca Al-Qur\'an.'],
+ ['وَأَنَا وَإِخْوَتِي نَعْمَلُ الْوَاجِبَ الْمَنْزِلِيَّ بَعْدَ صَلَاةِ الْعِشَاءِ فِي غُرْفَةِ الْمُذَاكَرَةِ. وَأَبِي يَقْرَأُ الْجَرِيدَةَ.','Aku dan saudara-saudaraku mengerjakan PR setelah salat Isya di ruang belajar. Ayahku membaca koran.']
+];
+
+/* ===== quiz sets ===== */
+const M2=[
+ {q:'Arti kata أَطْبُخُ adalah …',o:['Memasak','Mencuci','Membaca','Duduk'],a:0,w:'طَبَخَ = memasak. أَطْبُخُ = saya memasak.'},
+ {q:'Kata Arab untuk "Bibi (dari ibu)" adalah …',o:['عَمَّةٌ','خَالَةٌ','أُخْتٌ','جَدَّةٌ'],a:1,w:'خَالَةٌ = bibi dari pihak ibu; عَمَّةٌ = bibi dari pihak ayah.'},
+ {q:'Kata Arab untuk "Cucu (perempuan)" adalah …',o:['سِبْطٌ','بِنْتٌ','سِبْطَةٌ','زَوْجَةٌ'],a:2,w:'سِبْطَةٌ = cucu perempuan.'},
+ {q:'أُعِدُّ الطَّعَامَ artinya …',o:['Saya makan makanan','Saya menyiapkan makanan','Saya minum','Saya mencuci piring'],a:1,w:'أَعَدَّ = menyiapkan.'},
+ {q:'Pasangan kata yang BENAR adalah …',o:['أَبٌ – Ibu','جَدٌّ – Nenek','زَوْجٌ – Suami','عَمٌّ – Bibi'],a:2,w:'زَوْجٌ = suami; جَدٌّ = kakek; عَمٌّ = paman dari ayah.'}
+];
+const Q1=[ // true/false from reading, [text, true?, why]
+ ['أُسْرَةُ فَارُوق صَغِيرَةٌ',false,'Teks: أُسْرَتِي كَبِيرَةٌ (keluarga Faruq besar).'],
+ ['فَارُوق يَسْكُنُ فِي شَارِعِ بَاتُوبَارَا ٤٥ مَالَانْج',true,'Sesuai teks.'],
+ ['السَّيِّدُ تَوْفِيق هِدَايَة مُدَرِّسُ اللُّغَةِ الْعَرَبِيَّةِ',true,'Ayah Faruq guru bahasa Arab.'],
+ ['أُمُّ فَارُوق رَبَّةُ بَيْتٍ',true,'Ibu Faruq: هِيَ رَبَّةُ الْبَيْتِ.'],
+ ['أَخُو فَارُوق الْكَبِيرُ اِسْمُهُ حَسَن وَأُخْتُهُ الصَّغِيرَةُ اِسْمُهَا نَجْوَى',false,'Nama yang benar: حُسَيْن dan نَجْمَة.'],
+ ['جَدُّ فَارُوق مُمَرِّضٌ فِي الْمُسْتَشْفَى',false,'Kakek Faruq adalah طَبِيبٌ (dokter), bukan perawat.'],
+ ['نَحْنُ نَأْكُلُ فِي غُرْفَةِ الْجُلُوسِ',false,'Teks: kami makan di غُرْفَةِ الْأَكْلِ (ruang makan); di ruang keluarga kami duduk.'],
+ ['الْخَادِمَةُ تُسَاعِدُ أُمِّي فِي غُرْفَةِ الْمُذَاكَرَةِ',false,'Pembantu membantu ibu di dapur (الطَّبْخ), bukan di ruang belajar.'],
+ ['بَعْدَ صَلَاةِ الْمَغْرِبِ، أَبِي يَقْرَأُ الْجَرِيدَةَ',false,'Setelah Magrib mereka membaca Al-Qur\'an; ayah membaca koran setelah Isya.'],
+ ['فَارُوق وَإِخْوَتُهُ يَعْمَلُونَ الْوَاجِبَ الْمَنْزِلِيَّ فِي غُرْفَةِ الْمُذَاكَرَةِ',true,'إِخْوَتِي mencakup saudara-saudara kandung; PR dikerjakan di ruang belajar setelah Isya.']
+];
+const Q2=[
+ ['مَا عُنْوَانُ بَيْتِ فَارُوق؟','عُنْوَانُ بَيْتِهِ شَارِعُ بَاتُوبَارَا ٤٥ مَالَانْج.'],
+ ['أَيْنَ يَدْرُسُ فَارُوق؟','يَدْرُسُ فِي الْفَصْلِ السَّابِعِ مِنَ الْمَدْرَسَةِ الثَّانَوِيَّةِ الْحُكُومِيَّةِ ١ مَالَانْج.'],
+ ['مَا اسْمُ أَبِي فَارُوق؟','اِسْمُهُ تَوْفِيق هِدَايَة.'],
+ ['هَلْ أُمُّ فَارُوق اسْمُهَا نَجْمَة؟','لَا، اِسْمُهَا سِيتِي سَارَة. (نَجْمَة اسْمُ أُخْتِهِ الصَّغِيرَةِ.)'],
+ ['مَنِ الَّذِي يَعْمَلُ فِي الْمُسْتَشْفَى؟','جَدُّ فَارُوق، وَهُوَ طَبِيبٌ.'],
+ ['مَنِ الَّذِي يَدْرُسُ فِي الْمَدْرَسَةِ الاِبْتِدَائِيَّةِ؟','أُخْتُ فَارُوق الصَّغِيرَةُ، اِسْمُهَا نَجْمَة.'],
+ ['مَاذَا يَعْمَلُ فَارُوق وَأُسْرَتُهُ فِي غُرْفَةِ الْجُلُوسِ؟','يَجْلِسُونَ فِي غُرْفَةِ الْجُلُوسِ. (نَحْنُ نَجْلِسُ)'],
+ ['مَنِ الَّتِي تُسَاعِدُ أُمَّ فَارُوق فِي الْمَطْبَخِ؟','الْخَادِمَةُ.'],
+ ['مَاذَا يَعْمَلُ فَارُوق وَإِخْوَتُهُ بَعْدَ صَلَاةِ الْعِشَاءِ؟','يَعْمَلُونَ الْوَاجِبَ الْمَنْزِلِيَّ فِي غُرْفَةِ الْمُذَاكَرَةِ.'],
+ ['مَاذَا يَقْرَأُ أَبُو فَارُوق؟','يَقْرَأُ الْجَرِيدَةَ.']
+];
+const K1=[ // chips, alt allows swap of first two
+ {c:['أَنَا','أَشْرَبُ','الشَّايَ','فِي غُرْفَةِ الْجُلُوسِ'],tr:'Saya minum teh di ruang keluarga.'},
+ {c:['أُمِّي','تَطْبُخُ','الرُّزَّ','فِي الْمَطْبَخِ'],tr:'Ibuku memasak nasi di dapur.',alt:true},
+ {c:['نَحْنُ','نَأْكُلُ','الطَّعَامَ','فِي غُرْفَةِ الْأَكْلِ'],tr:'Kami makan makanan di ruang makan.'},
+ {c:['أَنْتَ','تَكْتُبُ','الدَّرْسَ','فِي غُرْفَةِ الْمُذَاكَرَةِ'],tr:'Kamu menulis pelajaran di ruang belajar.'},
+ {c:['نَحْنُ','نَقْرَأُ','الْقُرْآنَ','فِي الْمُصَلَّى'],tr:'Kami membaca Al-Qur\'an di musala.'},
+ {c:['مَحْفُوظٌ','يَسْكُنُ','فِي مَدِينَةِ مَالَانْج'],tr:'Mahfuzh tinggal di kota Malang.',alt:true}
+];
+const K2=[
+ {q:'أَنَا … الْجَرِيدَةَ فِي غُرْفَةِ الْجُلُوسِ.',o:['تَقْرَأُ','أَقْرَأُ','يَقْرَأُ','نَقْرَأُ'],a:1,w:'Dhamir أَنَا → huruf hamzah: أَقْرَأُ.'},
+ {q:'أَخِي … الدَّرْسَ.',o:['أَكْتُبُ','نَكْتُبُ','يَكْتُبُ','تَكْتُبِينَ'],a:2,w:'أَخِي (dia laki-laki, هُوَ) → يَكْتُبُ.'},
+ {q:'أَنْتِ يَا فَاطِمَةُ … فِي الْمَطْبَخِ.',o:['تَطْبُخِينَ','تَطْبُخُ','أَطْبُخُ','يَطْبُخُ'],a:0,w:'أَنْتِ (kamu perempuan) → تَـ … ـِينَ.'},
+ {q:'نَحْنُ … الطَّعَامَ فِي غُرْفَةِ الْأَكْلِ.',o:['تَأْكُلُ','يَأْكُلُ','آكُلُ','نَأْكُلُ'],a:3,w:'نَحْنُ → huruf nun: نَأْكُلُ.'},
+ {q:'أُمِّي … أَبِي فِي الْبَيْتِ.',o:['أُسَاعِدُ','تُسَاعِدُ','نُسَاعِدُ','يُسَاعِدُ'],a:1,w:'أُمِّي (dia perempuan, هِيَ) → تُسَاعِدُ.'},
+ {q:'مَاذَا … يَا نُورُ؟ — أَنَا أَشْرَبُ الْحَلِيبَ.',o:['تَشْرَبُ','أَشْرَبُ','يَشْرَبُ','نَشْرَبُ'],a:0,w:'Pertanyaan ditujukan kepada أَنْتَ/أَنْتِ → تَشْرَبُ.'}
+];
+const K3=[
+ {q:'Perbaiki: أَنَا تَذْهَبُ إِلَى الْمَدْرَسَةِ',o:['أَنَا أَذْهَبُ إِلَى الْمَدْرَسَةِ','أَنَا يَذْهَبُ إِلَى الْمَدْرَسَةِ','أَنَا نَذْهَبُ إِلَى الْمَدْرَسَةِ'],a:0,w:'Subjek "saya" → awalan hamzah.'},
+ {q:'Perbaiki: أَنْتَ أَدْرُسُ الْفِقْهَ',o:['أَنْتَ يَدْرُسُ الْفِقْهَ','أَنْتَ تَدْرُسُ الْفِقْهَ','أَنْتَ نَدْرُسُ الْفِقْهَ'],a:1,w:'Subjek "kamu (lk)" → awalan ta\'.'},
+ {q:'Perbaiki: أَنْتِ تَذْهَبُ إِلَى الْبَيْتِ',o:['أَنْتِ تَذْهَبِينَ إِلَى الْبَيْتِ','أَنْتِ أَذْهَبُ إِلَى الْبَيْتِ','أَنْتِ يَذْهَبُ إِلَى الْبَيْتِ'],a:0,w:'Subjek "kamu (pr)" → ta\' di depan + ـِينَ di belakang.'},
+ {q:'Perbaiki: نَحْنُ تَقْرَأُ الْقُرْآنَ',o:['نَحْنُ أَقْرَأُ الْقُرْآنَ','نَحْنُ يَقْرَأُ الْقُرْآنَ','نَحْنُ نَقْرَأُ الْقُرْآنَ'],a:2,w:'Subjek "kami/kita" → awalan nun.'}
+];
+const K4=[
+ ['Saya mempunyai keluarga kecil. Di antaranya ayahku, ibuku, kakakku (lk) dan adikku (pr).','عِنْدِي أُسْرَةٌ صَغِيرَةٌ. مِنْهُمْ أَبِي وَأُمِّي وَأَخِي الْكَبِيرُ وَأُخْتِي الصَّغِيرَةُ.'],
+ ['Kakekku dosen bahasa Inggris di universitas.','جَدِّي مُحَاضِرُ اللُّغَةِ الْإِنْجِلِيزِيَّةِ فِي الْجَامِعَةِ.'],
+ ['Setelah Zuhur, saya dan teman-temanku makan di kantin sekolah.','بَعْدَ صَلَاةِ الظُّهْرِ، أَنَا وَأَصْدِقَائِي نَأْكُلُ فِي مَقْصَفِ الْمَدْرَسَةِ.'],
+ ['Hai Umar! Apa yang kamu pelajari?','يَا عُمَرُ، مَاذَا تَدْرُسُ؟'],
+ ['Hai Fatimah! Apa yang kamu masak di dapur?','يَا فَاطِمَةُ، مَاذَا تَطْبُخِينَ فِي الْمَطْبَخِ؟']
+];
+const K5=[
+ ['رَشِيدَةُ تَطْبُخُ الطَّعَامَ فِي الْمَطْبَخِ.','Rasyidah memasak makanan di dapur. • رَشِيدَةُ = nama perempuan (dhamir هِيَ), mubtada\'. • تَطْبُخُ = fi\'l mudhari\' pelaku "dia (pr)", ditandai ta\' di awal, khabar. • الطَّعَامَ = objek (maf\'ul), berharakat fathah. • فِي الْمَطْبَخِ = keterangan tempat (di dapur).'],
+ ['أَنْتِ تُعِدِّينَ الْمَائِدَةَ.','Kamu (pr) menyiapkan meja. • أَنْتِ = dhamir "kamu perempuan", mubtada\'. • تُعِدِّينَ = fi\'l mudhari\' dengan ta\' di awal dan ـِينَ di akhir (pelaku perempuan), khabar. • الْمَائِدَةَ = objek (maf\'ul), fathah.']
+];
+const EV=[
+ {q:'Arti أَطْبُخُ adalah …',o:['Memasak','Mencuci','Minum','Duduk'],a:0},
+ {q:'Kata Arab untuk "Bibi (dari ibu)" …',o:['عَمَّةٌ','خَالَةٌ','أُخْتٌ','جَدَّةٌ'],a:1},
+ {q:'Kata Arab untuk "Kakek" …',o:['عَمٌّ','خَالٌ','جَدٌّ','أَبٌ'],a:2},
+ {q:'أَشْرَبُ الْحَلِيبَ artinya …',o:['Saya makan roti','Saya menulis susu','Saya membaca koran','Saya minum susu'],a:3},
+ {q:'"Adik perempuan" dalam bahasa Arab adalah …',o:['أُخْتٌ كَبِيرَةٌ','أُخْتٌ صَغِيرَةٌ','بِنْتٌ','سِبْطَةٌ'],a:1},
+ {q:'أَنَا … الْجَرِيدَةَ.',o:['تَقْرَأُ','يَقْرَأُ','أَقْرَأُ','نَقْرَأُ'],a:2},
+ {q:'هُوَ … الدَّرْسَ.',o:['أَكْتُبُ','تَكْتُبُ','نَكْتُبُ','يَكْتُبُ'],a:3},
+ {q:'أَنْتِ … فِي الْمَطْبَخِ.',o:['تَطْبُخُ','تَطْبُخِينَ','أَطْبُخُ','نَطْبُخُ'],a:1},
+ {q:'نَحْنُ … فِي غُرْفَةِ الْأَكْلِ.',o:['نَأْكُلُ','تَأْكُلُ','يَأْكُلُ','آكُلُ'],a:0},
+ {q:'أُمِّي … الطَّعَامَ.',o:['أَطْبُخُ','نَطْبُخُ','يَطْبُخُ','تَطْبُخُ'],a:3},
+ {q:'Kalimat yang BENAR adalah …',o:['أَنَا تَذْهَبُ','أَنْتِ تَذْهَبُ','نَحْنُ نَذْهَبُ','هُوَ تَذْهَبُ'],a:2},
+ {q:'Apa pekerjaan ayah Faruq?',o:['Dokter','Guru bahasa Arab','Ibu rumah tangga','Perawat'],a:1},
+ {q:'Di jalan mana Faruq tinggal?',o:['Jalan Merdeka 12 Malang','Jalan Batubara 45 Malang','Jalan Sudirman 7 Malang','Jalan Veteran 3 Malang'],a:1},
+ {q:'Apa pekerjaan kakek Faruq?',o:['Guru','Perawat','Dokter','Pedagang'],a:2},
+ {q:'Siapa nama adik perempuan Faruq?',o:['Najwa','Najmah','Salma','Sarah'],a:1},
+ {q:'Di mana keluarga Faruq makan setiap hari?',o:['Ruang keluarga','Dapur','Ruang makan','Musala'],a:2},
+ {q:'Apa yang dilakukan keluarga Faruq setelah salat Magrib?',o:['Membaca Al-Qur\'an','Membaca koran','Mengerjakan PR','Memasak nasi'],a:0},
+ {q:'Siapa nama ibu Faruq?',o:['Najmah','Siti Sarah','Fatimah','Nur'],a:1},
+ {q:'Susunan kalimat yang benar dari: فِي – أَنَا – أَسْكُنُ – مَالَانْج',o:['أَنَا أَسْكُنُ فِي مَالَانْج','فِي أَنَا مَالَانْج أَسْكُنُ','أَسْكُنُ مَالَانْج أَنَا فِي','مَالَانْج أَنَا فِي أَسْكُنُ'],a:0},
+ {q:'Kalimat yang benar untuk "Kamu (perempuan) membaca Al-Qur\'an":',o:['أَنْتِ تَقْرَأُ الْقُرْآنَ','أَنْتِ تَقْرَئِينَ الْقُرْآنَ','أَنْتِ أَقْرَأُ الْقُرْآنَ','أَنْتِ يَقْرَأُ الْقُرْآنَ'],a:1}
+];
+
+/* ===== generic MCQ with instant feedback ===== */
+function buildMCQ(id,data,scoreId,label){
+  const root=$(id);const st={got:0,done:0};
+  root.innerHTML='';
+  data.forEach((it,i)=>{
+    const d=document.createElement('div');d.className='q';
+    const qa=isAr(it.q)&&!/[a-z]{3}/i.test(it.q);
+    d.innerHTML=`<div class="qt"><span class="no">${i+1}</span>${qa?`<span class="ar">${it.q}</span>`:it.q.replace(/([؀-ۿ][؀-ۿ\s…،؟ً-ْ:]*[؀-ۿ…])/g,'<span class="ar" style="display:inline;font-size:1.3em">$1</span>')}</div><div class="opts"></div><div class="fb"></div>`;
+    const ops=d.querySelector('.opts');
+    const idx=shuffle(it.o.map((_,k)=>k));
+    idx.forEach(k=>{
+      const b=document.createElement('button');b.className='opt'+(isAr(it.o[k])&&!/[a-z]{3}/i.test(it.o[k])?' ar':'');b.innerHTML=it.o[k];
+      b.onclick=()=>{
+        if(d.dataset.done)return;d.dataset.done=1;st.done++;
+        const fb=d.querySelector('.fb');
+        if(k===it.a){b.classList.add('right');st.got++;fb.className='fb ok';fb.innerHTML='✅ Benar! '+(it.w||'')}
+        else{b.classList.add('wrong');[...ops.children].forEach((x,j)=>{if(idx[j]===it.a)x.classList.add('right')});fb.className='fb no';fb.innerHTML='❌ Belum tepat. '+(it.w||'')}
+        $(scoreId).textContent=`Skor: ${st.got}/${st.done} (dari ${data.length} soal)`;
+        setScore(scoreId,st.got,data.length,label);
+      };
+      ops.appendChild(b)});
+    root.appendChild(d)});
+  const rb=document.createElement('button');rb.className='sec';rb.textContent='↻ Ulangi';rb.onclick=()=>{buildMCQ(id,data,scoreId,label);$(scoreId).textContent='Skor: 0/0';delete scores[scoreId];recap()};root.appendChild(rb);
+}
+
+
+/* ===== ILLUSTRATIONS (vector, original) ===== */
+const SKIN=['#f6d2ad','#e8b98a','#d9a272'];
+function P(o){
+  const {x=0,y=0,s=1,t='boy',c='#2c6fbb',hj='#e76f51',peci=0,beard=0,glasses=0,sk=0,old=0,hair='#2b1d12'}=o;
+  const skin=SKIN[sk%3];const fem=(t==='girl'||t==='woman');
+  let g=`<g transform="translate(${x},${y}) scale(${s})">`;
+  g+=`<path d="M-25 58 Q-25 22 0 20 Q25 22 25 58Z" fill="${c}"/>`;
+  g+=`<path d="M-6 20 L0 30 L6 20Z" fill="#fff" opacity=".55"/>`;
+  if(fem) g+=`<path d="M-22 -2 Q-22 -26 0 -26 Q22 -26 22 -2 Q24 22 30 42 Q0 32 -30 42 Q-24 22 -22 -2Z" fill="${hj}"/>`;
+  g+=`<circle cx="0" cy="0" r="15" fill="${skin}"/>`;
+  if(fem){g+=`<path d="M-16 -3 Q-16 -19 0 -19 Q16 -19 16 -3 Q0 -11 -16 -3Z" fill="${hj}"/>`}
+  else{
+    if(old) g+=`<path d="M-15 -3 Q-16 -18 0 -17 Q16 -18 15 -3 Q8 -10 0 -9 Q-8 -10 -15 -3Z" fill="#e8e8e8"/>`;
+    else g+=`<path d="M-15 -3 Q-16 -19 0 -18 Q16 -19 15 -3 Q8 -11 0 -10 Q-8 -11 -15 -3Z" fill="${hair}"/>`;
+    if(peci) g+=`<path d="M-14 -8 Q-14 -25 0 -25 Q14 -25 14 -8Z" fill="#1f1f1f"/><rect x="-14" y="-9" width="28" height="3.5" rx="1.5" fill="#3a3a3a"/>`;
+  }
+  if(beard) g+=`<path d="M-12 5 Q0 24 12 5 Q0 12 -12 5Z" fill="#f1f1f1" stroke="#ddd" stroke-width=".6"/>`;
+  g+=`<circle cx="-5.5" cy="0" r="1.9" fill="#222"/><circle cx="5.5" cy="0" r="1.9" fill="#222"/>`;
+  g+=`<circle cx="-9" cy="5" r="2.6" fill="#f08a80" opacity=".55"/><circle cx="9" cy="5" r="2.6" fill="#f08a80" opacity=".55"/>`;
+  g+=`<path d="M-4.5 6 Q0 10.5 4.5 6" fill="none" stroke="#7a3b2a" stroke-width="1.5" stroke-linecap="round"/>`;
+  if(glasses) g+=`<circle cx="-5.5" cy="0" r="4.4" fill="none" stroke="#333" stroke-width="1"/><circle cx="5.5" cy="0" r="4.4" fill="none" stroke="#333" stroke-width="1"/><path d="M-1 0 H1" stroke="#333"/>`;
+  return g+'</g>';
+}
+const star=(x,y,r,f)=>`<polygon transform="translate(${x},${y})" points="0,${-r} ${r*.3},${-r*.3} ${r},0 ${r*.3},${r*.3} 0,${r} ${-r*.3},${r*.3} ${-r},0 ${-r*.3},${-r*.3}" fill="${f}"/>`;
+const cloud=(x,y,k=1)=>`<g transform="translate(${x},${y}) scale(${k})" fill="#fff" opacity=".95"><ellipse cx="0" cy="0" rx="34" ry="14"/><ellipse cx="-18" cy="-8" rx="16" ry="12"/><ellipse cx="10" cy="-12" rx="20" ry="14"/></g>`;
+function coverSVG(){
+  let g=`<svg viewBox="0 0 640 430" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Keluarga di depan rumah">
+  <defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#9edcf5"/><stop offset="1" stop-color="#e6f7ff"/></linearGradient>
+  <linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7ccf6a"/><stop offset="1" stop-color="#4fa84a"/></linearGradient></defs>
+  <rect width="640" height="430" rx="28" fill="url(#sky)"/>
+  <circle cx="540" cy="70" r="38" fill="#ffd45e"/><circle cx="540" cy="70" r="52" fill="#ffd45e" opacity=".25"/>
+  ${cloud(110,70,1.2)}${cloud(330,45,.9)}${cloud(470,140,.7)}
+  <path d="M0 300 Q160 250 320 290 T640 280 V430 H0Z" fill="#a8e08f"/>
+  <rect y="330" width="640" height="100" fill="url(#gr)" rx="0"/>
+  <!-- house -->
+  <rect x="190" y="150" width="260" height="170" fill="#fff3d6" stroke="#d9b36a" stroke-width="3"/>
+  <polygon points="170,155 320,60 470,155" fill="#c0563c" stroke="#8f3c28" stroke-width="3"/>
+  <rect x="395" y="75" width="26" height="45" fill="#a34a34"/>
+  <rect x="218" y="190" width="62" height="62" rx="6" fill="#cfeaff" stroke="#6aa9d6" stroke-width="3"/><path d="M249 190V252M218 221H280" stroke="#6aa9d6" stroke-width="3"/>
+  <rect x="360" y="190" width="62" height="62" rx="6" fill="#cfeaff" stroke="#6aa9d6" stroke-width="3"/><path d="M391 190V252M360 221H422" stroke="#6aa9d6" stroke-width="3"/>
+  <rect x="294" y="236" width="52" height="84" rx="26" fill="#8d5a2b"/><circle cx="336" cy="282" r="3.5" fill="#ffd45e"/>
+  ${star(320,118,13,'#ffd45e')}
+  <!-- trees -->
+  <rect x="86" y="250" width="14" height="80" fill="#8d5a2b"/><circle cx="93" cy="238" r="46" fill="#3f9e55"/><circle cx="70" cy="262" r="28" fill="#4cb566"/>
+  <rect x="560" y="262" width="12" height="68" fill="#8d5a2b"/><circle cx="566" cy="250" r="36" fill="#3f9e55"/>
+  <!-- family -->
+  ${P({x:150,y:325,s:1.05,t:'man',c:'#6d597a',peci:1,beard:1,glasses:1,old:1,sk:1})}
+  ${P({x:225,y:332,s:1.0,t:'woman',c:'#6d597a',hj:'#b5838d',sk:1})}
+  ${P({x:305,y:340,s:1.1,t:'man',c:'#2c6fbb',peci:1})}
+  ${P({x:385,y:340,s:1.08,t:'woman',c:'#e76f51',hj:'#7b2cbf'})}
+  ${P({x:455,y:352,s:.95,t:'boy',c:'#2a9d8f',peci:0,sk:2})}
+  ${P({x:520,y:360,s:.85,t:'girl',c:'#ef476f',hj:'#f77f00'})}
+  <text x="40" y="396" font-size="34">🌿</text><text x="580" y="404" font-size="34">🌼</text>
+  <text x="115" y="190" font-size="30">📖</text><text x="560" y="190" font-size="30">✏️</text><text x="30" y="150" font-size="26">⭐</text>
+  </svg>`;return g}
+
+function famSVG(){
+  const M=[
+   {t:'man',c:'#6d597a',peci:1,beard:1,glasses:1,old:1,sk:1,a:'جَدِّي',m:'Kakekku'},
+   {t:'woman',c:'#6d597a',hj:'#b5838d',sk:1,a:'جَدَّتِي',m:'Nenekku'},
+   {t:'man',c:'#2c6fbb',peci:1,a:'أَبِي',m:'Ayahku'},
+   {t:'woman',c:'#e76f51',hj:'#7b2cbf',a:'أُمِّي',m:'Ibuku'},
+   {t:'boy',c:'#2a9d8f',sk:2,a:'أَخِي',m:'Kakak/saudaraku'},
+   {t:'boy',c:'#f4b53f',peci:1,a:'أَنَا',m:'Aku (Faruq)',me:1},
+   {t:'girl',c:'#ef476f',hj:'#f77f00',a:'أُخْتِي',m:'Saudariku'}];
+  let g=`<svg viewBox="0 0 760 290" xmlns="http://www.w3.org/2000/svg">
+  <defs><linearGradient id="wall" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff7e0"/><stop offset="1" stop-color="#ffe9b8"/></linearGradient></defs>
+  <rect width="760" height="290" fill="url(#wall)"/><rect y="235" width="760" height="55" fill="#e2c28f"/>
+  <path d="M0 40 H760" stroke="#f1d79a" stroke-width="3"/>
+  ${star(60,40,10,'#f4b53f')}${star(700,40,10,'#f4b53f')}${star(380,34,13,'#1b8f6a')}
+  <text x="380" y="62" text-anchor="middle" class="svgtxt" font-size="28" fill="#0f6b4f" font-weight="700">صُورَةُ أُسْرَتِي</text>
+  <rect x="14" y="14" width="732" height="262" rx="18" fill="none" stroke="#c9974a" stroke-width="5"/>`;
+  M.forEach((p,i)=>{const x=72+i*103;const sc=p.t==='boy'||p.t==='girl'?1.45:1.7;
+    g+=`<g class="roomhit" onclick="speak('${p.a}')"><rect x="${x-48}" y="90" width="96" height="175" fill="transparent"/>`;
+    g+=P({...p,x:x,y:208-56*sc+ (p.t==='boy'||p.t==='girl'?0:0),s:sc});
+    g+=`<text x="${x}" y="256" text-anchor="middle" class="svgtxt" font-size="26" fill="${p.me?'#d6361f':'#1f2a2e'}" font-weight="700">${p.a}</text></g>`;
+    if(p.me) g+=`<text x="${x+26}" y="105" font-size="22">⭐</text>`;
+  });
+  return g+'</svg>';
+}
+function houseSVG(){
+  const room=(x,y,w,h,fill,ar,id,inner)=>`<g class="roomhit" onclick="speak('${ar}')"><rect class="rf" x="${x}" y="${y}" width="${w}" height="${h}" rx="10" fill="${fill}" stroke="#b9945a" stroke-width="3"/>${inner}<rect x="${x+8}" y="${y+8}" width="${ar.length>9?150:112}" height="30" rx="15" fill="#0f6b4f"/><text x="${x+8+(ar.length>9?75:56)}" y="${y+30}" text-anchor="middle" class="svgtxt" font-size="19" fill="#fff" font-weight="700">${ar}</text><text x="${x+w-10}" y="${y+h-8}" text-anchor="end" font-size="11" fill="#6b5a3a" font-family="Nunito,sans-serif">${id}</text></g>`;
+  let g=`<svg viewBox="0 0 760 420" xmlns="http://www.w3.org/2000/svg">
+   <rect width="760" height="420" fill="#d8f0fb"/>${cloud(110,40,1.1)}${cloud(640,50,.9)}
+   <rect y="385" width="760" height="35" fill="#7ccf6a"/>
+   <polygon points="20,120 380,18 740,120" fill="#c0563c" stroke="#8f3c28" stroke-width="3"/>${star(380,78,16,'#ffd45e')}
+   <rect x="40" y="115" width="680" height="272" fill="#fff3d6" stroke="#d9b36a" stroke-width="4"/>`;
+  g+=room(52,126,326,122,'#fde6c8','غُرْفَةُ الْجُلُوسِ','ruang keluarga',
+    `<rect x="75" y="200" width="160" height="44" rx="12" fill="#e07a5f"/><rect x="75" y="180" width="160" height="30" rx="12" fill="#cf6a50"/>
+     ${P({x:120,y:176,s:.62,t:'man',c:'#2c6fbb',peci:1})}${P({x:175,y:178,s:.6,t:'girl',c:'#ef476f',hj:'#f77f00'})}
+     <text x="300" y="236" font-size="38">🪴</text><text x="270" y="190" font-size="30">📺</text>`);
+  g+=room(386,126,326,122,'#e1f3e4','غُرْفَةُ الْأَكْلِ','ruang makan',
+    `<rect x="430" y="196" width="230" height="14" rx="5" fill="#8d5a2b"/><rect x="448" y="210" width="10" height="34" fill="#6f4520"/><rect x="632" y="210" width="10" height="34" fill="#6f4520"/>
+     <text x="450" y="196" font-size="26">🍽️</text><text x="500" y="196" font-size="26">🍚</text><text x="550" y="196" font-size="26">🥛</text><text x="600" y="196" font-size="26">🍞</text>
+     ${P({x:470,y:168,s:.5,t:'boy',c:'#2a9d8f',sk:2})}${P({x:560,y:170,s:.5,t:'woman',c:'#e76f51',hj:'#7b2cbf'})}${P({x:640,y:170,s:.5,t:'man',c:'#2c6fbb',peci:1})}`);
+  g+=room(52,256,326,122,'#ffe7e0','الْمَطْبَخُ','dapur',
+    `<rect x="215" y="318" width="140" height="58" rx="6" fill="#b8c4cc"/><circle cx="245" cy="320" r="9" fill="#555"/><circle cx="285" cy="320" r="9" fill="#555"/><text x="268" y="316" font-size="34">🍲</text><text x="318" y="316" font-size="30">🍳</text>
+     ${P({x:130,y:334,s:.62,t:'woman',c:'#e76f51',hj:'#7b2cbf'})}${P({x:185,y:338,s:.55,t:'woman',c:'#43aa8b',hj:'#f4b53f'})}`);
+  g+=room(386,256,326,122,'#e5ecff','غُرْفَةُ الْمُذَاكَرَةِ','ruang belajar',
+    `<rect x="440" y="334" width="200" height="12" rx="4" fill="#8d5a2b"/><rect x="452" y="346" width="9" height="30" fill="#6f4520"/><rect x="620" y="346" width="9" height="30" fill="#6f4520"/>
+     <text x="450" y="332" font-size="26">📚</text><text x="560" y="332" font-size="26">📖</text><text x="640" y="300" font-size="26">💡</text>
+     ${P({x:520,y:312,s:.5,t:'boy',c:'#f4b53f',peci:1})}${P({x:595,y:312,s:.5,t:'girl',c:'#ef476f',hj:'#f77f00'})}`);
+  return g+'</svg>';
+}
+function sceneSVG(){
+  let g=`<svg viewBox="0 0 760 330" xmlns="http://www.w3.org/2000/svg">
+  <rect width="760" height="330" fill="#fff4dc"/><rect y="250" width="760" height="80" fill="#e8c99b"/>
+  <rect x="520" y="40" width="150" height="110" rx="8" fill="#cfeaff" stroke="#6aa9d6" stroke-width="5"/><path d="M595 40V150M520 95H670" stroke="#6aa9d6" stroke-width="4"/><text x="560" y="130" font-size="34">☁️</text>
+  <rect x="60" y="50" width="120" height="80" rx="6" fill="#fff" stroke="#c9974a" stroke-width="4"/><text x="90" y="105" font-size="40">🌙</text>
+  <text x="300" y="70" class="svgtxt" font-size="26" fill="#0f6b4f" font-weight="700" text-anchor="middle">مُشَاهَدَةُ الصُّورَةِ</text>
+  <rect x="120" y="215" width="520" height="22" rx="8" fill="#8d5a2b"/><rect x="150" y="237" width="14" height="60" fill="#6f4520"/><rect x="596" y="237" width="14" height="60" fill="#6f4520"/>
+  ${P({x:190,y:178,s:1.1,t:'girl',c:'#2a9d8f',hj:'#2c6fbb',sk:0})}
+  ${P({x:310,y:178,s:1.1,t:'girl',c:'#ef476f',hj:'#f15bb5'})}
+  ${P({x:430,y:178,s:1.1,t:'boy',c:'#f4b53f',peci:0,sk:2})}
+  ${P({x:550,y:178,s:1.1,t:'girl',c:'#9b5de5',hj:'#f77f00'})}
+  <text x="160" y="214" font-size="34">📖</text><text x="276" y="214" font-size="32">✍️</text><text x="396" y="214" font-size="32">🥛</text><text x="516" y="214" font-size="32">🍽️</text>
+  <text x="330" y="270" font-size="30">🥪</text><text x="240" y="268" font-size="26">🍎</text>
+  </svg>`;return g}
+const ACTV=[['boy','#2c6fbb','',1,'🪑','#e3f0ff'],['girl','#2a9d8f','#f4b53f',0,'✍️','#e3f6ef'],['boy','#e07a5f','',1,'📰','#fdeee6'],['girl','#9b5de5','#f15bb5',0,'🥛','#f3e8ff'],['woman','#e76f51','#7b2cbf',0,'🍚','#fff0e0'],['boy','#43aa8b','',0,'🍽️','#e6f7ef'],['girl','#ef476f','#f77f00',0,'🤝','#ffe6ee'],['boy','#118ab2','',0,'🏠','#e0f4fb'],['girl','#06a77d','#ff9f1c',0,'🍳','#e3fbf3'],['girl','#f78c6b','#118ab2',0,'🧺','#fff0e8'],['boy','#8d6e63','',1,'🍞','#f4ece4'],['boy','#3a86ff','',1,'📚','#e6eeff']];
+function actSVG(i){const a=ACTV[i];
+  return `<svg viewBox="0 0 200 140" xmlns="http://www.w3.org/2000/svg"><rect width="200" height="140" fill="${a[5]}"/><ellipse cx="100" cy="132" rx="90" ry="10" fill="#000" opacity=".06"/>
+  <circle cx="30" cy="24" r="10" fill="#ffd45e" opacity=".8"/>${P({x:78,y:58,s:1.25,t:a[0],c:a[1],hj:a[2]||'#e76f51',peci:a[3],sk:i})}
+  <text x="128" y="112" font-size="52">${a[4]}</text></svg>`}
+const AVS=[ // [male spec, female spec, scale]
+ [{t:'man',c:'#6d597a',peci:1,beard:1,glasses:1,old:1,sk:1},{t:'woman',c:'#6d597a',hj:'#b5838d',sk:1},1],
+ [{t:'man',c:'#2c6fbb',peci:1},{t:'woman',c:'#e76f51',hj:'#7b2cbf'},1],
+ [{t:'man',c:'#43aa8b',peci:1,sk:1},{t:'woman',c:'#06a77d',hj:'#ff9f1c',sk:1},1],
+ [{t:'man',c:'#3a86ff',sk:2},{t:'woman',c:'#9b5de5',hj:'#f15bb5',sk:2},1],
+ [{t:'boy',c:'#2a9d8f'},{t:'girl',c:'#ef476f',hj:'#f77f00'},.95],
+ [{t:'boy',c:'#118ab2',sk:1},{t:'girl',c:'#f78c6b',hj:'#118ab2',sk:1},1],
+ [{t:'boy',c:'#f4b53f',sk:2},{t:'girl',c:'#06d6a0',hj:'#ff9f1c',sk:2},.8],
+ [{t:'boy',c:'#e07a5f'},{t:'girl',c:'#c77dff',hj:'#f77f00'},.85],
+ [{t:'boy',c:'#8ecae6'},{t:'girl',c:'#ffafcc',hj:'#a2d2ff'},.65],
+ [{t:'man',c:'#264653',peci:1},{t:'woman',c:'#e9c46a',hj:'#e76f51'},1]];
+function avSVG(i,g){const a=AVS[i];const sp=g?a[1]:a[0];const s=a[2]*.95;
+  return `<svg viewBox="0 0 80 80" xmlns="http://www.w3.org/2000/svg">${P({...sp,x:40,y:78-56*s,s})}</svg>`}
+function pronSVG(i){
+  const bg='<rect width="200" height="120" rx="16" fill="#e3f4ec"/>';
+  const lab=(t)=>`<text x="100" y="112" text-anchor="middle" class="svgtxt" font-size="18" fill="#0f6b4f">${t}</text>`;
+  let b='';
+  if(i===0)b=P({x:100,y:36,s:1.0,t:'boy',c:'#f4b53f',peci:1})+`<text x="140" y="60" font-size="26">👈</text>`;
+  if(i===1)b=P({x:100,y:36,s:1.0,t:'boy',c:'#2c6fbb'})+`<text x="145" y="60" font-size="24">👉</text><text x="30" y="60" font-size="24">👆</text>`;
+  if(i===2)b=P({x:100,y:36,s:1.0,t:'girl',c:'#ef476f',hj:'#f77f00'})+`<text x="145" y="60" font-size="24">👉</text>`;
+  if(i===3)b=P({x:100,y:36,s:1.0,t:'man',c:'#2c6fbb',peci:1})+`<text x="30" y="30" font-size="22">💭</text>`;
+  if(i===4)b=P({x:100,y:36,s:1.0,t:'woman',c:'#e76f51',hj:'#7b2cbf'})+`<text x="30" y="30" font-size="22">💭</text>`;
+  if(i===5)b=P({x:50,y:46,s:.8,t:'boy',c:'#2a9d8f'})+P({x:100,y:40,s:.9,t:'girl',c:'#ef476f',hj:'#f77f00'})+P({x:150,y:46,s:.8,t:'man',c:'#2c6fbb',peci:1});
+  return `<svg viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg">${bg}${b}</svg>`}
+
+
+function storySVG(){
+  const pan=(x,y,bg,ar,n,inner)=>`<g class="roomhit" onclick="speak('${ar}')"><rect x="${x}" y="${y}" width="240" height="190" rx="14" fill="${bg}" stroke="#c9974a" stroke-width="3"/><g transform="translate(${x},${y})">${inner}</g>
+   <circle cx="${x+22}" cy="${y+22}" r="13" fill="#0f6b4f"/><text x="${x+22}" y="${y+27}" text-anchor="middle" font-size="14" fill="#fff" font-weight="800" font-family="Nunito,sans-serif">${n}</text>
+   <rect x="${x+10}" y="${y+152}" width="220" height="30" rx="15" fill="#0f6b4f" opacity=".92"/><text x="${x+120}" y="${y+174}" text-anchor="middle" class="svgtxt" font-size="14.5" fill="#fff" font-weight="700">${ar}</text></g>`;
+  const floor='<rect y="120" width="240" height="30" fill="#e8c99b"/>';
+  let g=`<svg viewBox="0 0 760 410" xmlns="http://www.w3.org/2000/svg"><rect width="760" height="410" fill="#fffaf0"/>`;
+  g+=pan(10,10,'#fde6c8','كُلَّ يَوْمٍ نَجْلِسُ فِي غُرْفَةِ الْجُلُوسِ',1,
+    floor+`<rect x="40" y="88" width="160" height="40" rx="12" fill="#e07a5f"/><rect x="40" y="70" width="160" height="28" rx="12" fill="#cf6a50"/>${P({x:80,y:68,s:.62,t:'man',c:'#2c6fbb',peci:1})}${P({x:125,y:72,s:.55,t:'woman',c:'#9b5de5',hj:'#7b2cbf'})}${P({x:165,y:78,s:.5,t:'boy',c:'#f4b53f',peci:1})}<text x="190" y="50" font-size="26">🪴</text>`);
+  g+=pan(260,10,'#e1f3e4','وَنَأْكُلُ فِي غُرْفَةِ الْأَكْلِ',2,
+    floor+`<rect x="30" y="92" width="180" height="12" rx="5" fill="#8d5a2b"/><rect x="42" y="104" width="8" height="26" fill="#6f4520"/><rect x="190" y="104" width="8" height="26" fill="#6f4520"/><text x="50" y="92" font-size="24">🍚</text><text x="95" y="92" font-size="24">🥛</text><text x="140" y="92" font-size="24">🍽️</text>${P({x:60,y:66,s:.5,t:'boy',c:'#2a9d8f',sk:2})}${P({x:120,y:62,s:.5,t:'woman',c:'#e76f51',hj:'#7b2cbf'})}${P({x:180,y:64,s:.5,t:'girl',c:'#ef476f',hj:'#f77f00'})}`);
+  g+=pan(510,10,'#ffe7e0','أُمِّي تَطْبُخُ الطَّعَامَ فِي الْمَطْبَخِ',3,
+    floor+`<rect x="110" y="92" width="120" height="40" rx="6" fill="#b8c4cc"/><text x="140" y="92" font-size="34">🍲</text><text x="185" y="92" font-size="28">🍳</text>${P({x:55,y:84,s:.8,t:'woman',c:'#e76f51',hj:'#7b2cbf'})}<text x="20" y="60" font-size="22">♨️</text>`);
+  g+=pan(10,210,'#ffe9cc','وَخَادِمَةٌ تُسَاعِدُ أُمِّي عَلَى الطَّبْخِ',4,
+    floor+`<rect x="130" y="92" width="100" height="40" rx="6" fill="#b8c4cc"/><text x="150" y="92" font-size="30">🥘</text>${P({x:50,y:84,s:.8,t:'woman',c:'#43aa8b',hj:'#f4b53f',sk:1})}${P({x:100,y:90,s:.7,t:'woman',c:'#e76f51',hj:'#7b2cbf'})}<text x="190" y="50" font-size="22">🤝</text>`);
+  g+=pan(260,210,'#ffd9b3','بَعْدَ صَلَاةِ الْمَغْرِبِ نَقْرَأُ الْقُرْآنَ',5,
+    `<rect width="240" height="150" rx="12" fill="#ffd9b3"/><circle cx="195" cy="40" r="22" fill="#ff9f43"/><path d="M0 120 H240V150H0Z" fill="#c78a5a"/><text x="30" y="40" font-size="24">🌇</text>${P({x:70,y:84,s:.62,t:'man',c:'#2c6fbb',peci:1})}${P({x:120,y:88,s:.55,t:'woman',c:'#e76f51',hj:'#7b2cbf'})}${P({x:165,y:94,s:.5,t:'boy',c:'#f4b53f',peci:1})}<text x="95" y="130" font-size="22">📖</text><text x="140" y="132" font-size="22">📖</text>`);
+  g+=pan(510,210,'#dfe7ff','بَعْدَ صَلَاةِ الْعِشَاءِ نَعْمَلُ الْوَاجِبَ',6,
+    `<rect width="240" height="150" rx="12" fill="#dfe7ff"/><text x="190" y="40" font-size="26">🌙</text><rect y="120" width="240" height="30" fill="#c5cdf0"/><rect x="30" y="96" width="140" height="10" rx="4" fill="#8d5a2b"/><text x="40" y="96" font-size="22">📚</text><text x="120" y="96" font-size="22">✍️</text>${P({x:70,y:68,s:.5,t:'boy',c:'#f4b53f',peci:1})}${P({x:125,y:68,s:.5,t:'girl',c:'#ef476f',hj:'#f77f00'})}${P({x:205,y:86,s:.5,t:'man',c:'#2c6fbb',peci:1})}<text x="185" y="124" font-size="20">📰</text>`);
+  return g+'</svg>'}
+
+/* ===== flashcards ===== */
+function buildCards(){
+  $('actCards').innerHTML=ACT.map((a,i)=>`<div class="fc" onclick="this.classList.toggle('flip')">
+   <div class="face front"><button class="spk" onclick="event.stopPropagation();speak('${a[0]}')">🔊</button><div class="sc">${actSVG(i)}</div><div class="ar">${a[0]}</div><div class="hint">klik untuk arti</div></div>
+   <div class="face back"><div class="emo">${a[2]}</div><b>${a[1]}</b><div class="ar" style="font-size:1.25rem">${a[0]}</div></div></div>`).join('');
+  $('famGrid').innerHTML=FAM.map((p,pi)=>`<div class="p">`+p.map((x,i)=>`<div class="pr"><div class="av">${avSVG(pi,i)}<span class="ar" onclick="speak('${x[0]}')">${x[0]}</span></div><small>${x[1]}</small></div>`).join('')+`</div>`).join('');
+$('coverArt').innerHTML=coverSVG();$('familyArt').innerHTML=famSVG();$('houseArt').innerHTML=houseSVG();$('sceneArt').innerHTML=sceneSVG();$('storyArt').innerHTML=storySVG();
+}
+/* ===== match ===== */
+const matchState={};
+function buildMatch(id){
+  const meanings=shuffle(ACT.map(a=>a[1]));
+  matchState[id]=ACT.map(a=>a[1]);
+  $(id).innerHTML=ACT.map((a,i)=>`<div class="row" style="margin:6px 0"><span class="ar" style="font-size:1.3rem;min-width:210px">${a[0]}</span><select data-i="${i}"><option value="">— pilih arti —</option>${meanings.map(m=>`<option>${m}</option>`).join('')}</select></div>`).join('');
+}
+function checkMatch(id){let g=0;$(id).querySelectorAll('select').forEach(s=>{const ok=s.value===matchState[id][+s.dataset.i];s.className=ok?'ok':'no';if(ok)g++});
+  const o=$(id+'s');o.style.display='inline-block';o.textContent=`Skor: ${g}/${ACT.length}`;setScore(id,g,ACT.length,'M1 Mencocokkan kegiatan')}
+function resetMatch(id){buildMatch(id);$(id+'s').style.display='none';delete scores[id];recap()}
+
+/* ===== conjugation explorer ===== */
+let cvP=3;
+function buildConj(){
+  $('cvSel').innerHTML=VERBS.map((v,i)=>`<option value="${i}">${v[1].replace(/^أَ/,'').length?'':''}${v[0]} — ${v[4]}</option>`).join('');
+  $('pronBtns').innerHTML=PR.map((p,i)=>`<button class="${i===cvP?'on':''}" onclick="cvP=${i};buildConj2()">${p}</button>`).join('');
+  $('cvSel').onchange=buildConj2;buildConj2();
+}
+function buildConj2(){
+  const v=VERBS[+$('cvSel').value];[...$('pronBtns').children].forEach((b,i)=>b.classList.toggle('on',i===cvP));
+  const w=v[1+cvP];
+  let h=w;const first=w[0];
+  // highlight first letter (with its harakat) and the ـِينَ suffix
+  const m=w.match(/^(.[ً-ْ]*)(.*?)(ِينَ)?$/u);
+  if(m){h=`<span class="pre">${m[1]}</span>${m[2]}${m[3]?`<span class="suf">${m[3]}</span>`:''}`}
+  $('cvOut').innerHTML=h;$('cvOut').dataset.t=w;$('cvAv').innerHTML=pronSVG(cvP);
+  $('cvMean').textContent=`${PR[cvP]} (${PRN[cvP]}) — ${v[0]}`;
+  const note=['أ','ت','ت','ي','ت','ن'];
+  $('cvNote').innerHTML=`Tanda pelaku: awalan <b>${[ 'hamzah (أ)','ta\' (ت)','ta\' (ت) + ـِينَ di akhir','ya\' (ي)','ta\' (ت)','nun (ن)'][cvP]}</b>`;
+  $('cvOut').parentElement.querySelector('button').onclick=()=>speak(w);
+}
+function buildVerbTable(){
+  let h='<tr><th>No</th><th>Arti</th>'+['نَحْنُ','هِيَ','هُوَ','أَنْتِ','أَنْتَ','أَنَا'].map(p=>`<th class="ar" style="text-align:center">${p}</th>`).join('')+'</tr>';
+  VERBS.forEach((v,i)=>{h+=`<tr><td>${i+1}</td><td>${v[0]}</td>`+[6,5,4,3,2,1].map(k=>`<td class="ar" style="text-align:center">${v[k]}</td>`).join('')+'</tr>'});
+  $('verbTable').innerHTML=h;
+}
+
+/* ===== reading ===== */
+let harOn=true;
+function buildReading(){
+  $('readText').innerHTML=TEXT.map((t,i)=>`<span class="s" data-i="${i}" data-orig="${t[0]}">${t[0]}</span>`).join(' ');
+  $('readText').querySelectorAll('.s').forEach(s=>s.onclick=()=>{
+    $('readText').querySelectorAll('.s').forEach(x=>x.classList.remove('sel'));s.classList.add('sel');
+    const t=TEXT[+s.dataset.i];$('trbox').innerHTML=`<b>Terjemahan:</b> ${t[1]}<br><button class="sec" style="margin-top:6px" onclick="speak(TEXT[${s.dataset.i}][0])">🔊 Dengar kalimat ini</button>`});
+}
+function toggleHarakat(){harOn=!harOn;$('readText').querySelectorAll('.s').forEach(s=>s.textContent=harOn?s.dataset.orig:s.dataset.orig.replace(HAR,''));$('hbtn').textContent=harOn?'Sembunyikan harakat':'Tampilkan harakat'}
+function readAll(){speak(TEXT.map(t=>t[0]).join(' '))}
+
+/* ===== T/F ===== */
+function buildTF(){
+  const st={got:0,done:0};
+  $('q1').innerHTML='';
+  Q1.forEach((q,i)=>{
+    const d=document.createElement('div');d.className='q';
+    d.innerHTML=`<div class="qt"><span class="no">${i+1}</span><span class="ar">${q[0]}</span></div><div class="tf"><button class="ar" data-v="1">صَحِيحٌ (ص)</button><button class="ar" data-v="0">خَطَأٌ (خ)</button></div><div class="fb"></div>`;
+    d.querySelectorAll('button').forEach(b=>b.onclick=()=>{
+      if(d.dataset.done)return;d.dataset.done=1;st.done++;const v=b.dataset.v==='1';const fb=d.querySelector('.fb');
+      if(v===q[1]){b.classList.add('right');st.got++;fb.className='fb ok';fb.innerHTML='✅ Benar. '+q[2]}
+      else{b.classList.add('wrong');fb.className='fb no';fb.innerHTML=`❌ Jawaban yang benar: <b>${q[1]?'صحيح':'خطأ'}</b>. `+q[2]}
+      $('q1s').textContent=`Skor: ${st.got}/${st.done} (dari ${Q1.length} soal)`;setScore('q1',st.got,Q1.length,'Q1 Benar/Salah teks')});
+    $('q1').appendChild(d)});
+  const r=document.createElement('button');r.className='sec';r.textContent='↻ Ulangi';r.onclick=()=>{buildTF();$('q1s').textContent='Skor: 0/0';delete scores.q1;recap()};$('q1').appendChild(r);
+}
+function buildQ2(){
+  $('q2').innerHTML=Q2.map((q,i)=>`<div class="q"><div class="qt"><span class="no">${i+1}</span><span class="ar">${q[0]}</span></div><input type="text" class="ar" style="width:100%;font-family:var(--ar);font-size:1.3rem;direction:rtl" placeholder="اُكْتُبْ إِجَابَتَكَ… (opsional)"><div style="margin-top:6px"><button class="sec" onclick="tg(this)">Lihat contoh jawaban</button><div class="reveal ar" style="font-size:1.3rem;color:var(--green)">${q[1]}</div></div></div>`).join('')}
+
+/* ===== sentence builder ===== */
+function buildK1(){
+  const root=$('k1');root.innerHTML='';const st={got:0};const done=new Set();
+  K1.forEach((it,i)=>{
+    const d=document.createElement('div');d.className='q';
+    d.innerHTML=`<div class="qt"><span class="no">${i+1}</span>${it.tr}</div><div class="ans"></div><div class="bank"></div><div class="row"><button onclick="">Periksa</button><button class="sec">Hapus</button></div><div class="fb"></div>`;
+    const ans=d.querySelector('.ans'),bank=d.querySelector('.bank'),fb=d.querySelector('.fb');const [chk,clr]=d.querySelectorAll('button');
+    let seq=[];const order=shuffle(it.c.map((_,k)=>k));
+    const chips={};
+    order.forEach(k=>{const c=document.createElement('button');c.className='chip';c.textContent=it.c[k];chips[k]=c;
+      c.onclick=()=>{if(done.has(i))return;seq.push(k);c.classList.add('used');render()};bank.appendChild(c)});
+    function render(){ans.innerHTML='';seq.forEach((k,p)=>{const a=document.createElement('button');a.className='chip';a.textContent=it.c[k];a.onclick=()=>{if(done.has(i))return;seq.splice(p,1);chips[k].classList.remove('used');render()};ans.appendChild(a)})}
+    clr.onclick=()=>{if(done.has(i))return;seq=[];Object.values(chips).forEach(c=>c.classList.remove('used'));render();fb.className='fb'};
+    chk.onclick=()=>{if(done.has(i))return;
+      if(seq.length<it.c.length){fb.className='fb no';fb.textContent='Susun semua kata terlebih dahulu.';return}
+      const sol=it.c.map((_,k)=>k);const alt=it.alt?[1,0,...sol.slice(2)]:null;
+      const ok=seq.join()===sol.join()||(alt&&seq.join()===alt.join());
+      done.add(i);
+      if(ok){st.got++;fb.className='fb ok';fb.innerHTML='✅ Benar! <span class="ar" style="display:inline;font-size:1.3em">'+seq.map(k=>it.c[k]).join(' ')+'</span>'}
+      else{fb.className='fb no';fb.innerHTML='❌ Susunan yang tepat: <span class="ar" style="display:inline;font-size:1.3em">'+it.c.join(' ')+'</span>'}
+      $('k1s').textContent=`Skor: ${st.got}/${done.size} (dari ${K1.length} soal)`;setScore('k1',st.got,K1.length,'K1 Menyusun kalimat')};
+    root.appendChild(d)});
+  const r=document.createElement('button');r.className='sec';r.textContent='↻ Ulangi';r.onclick=()=>{buildK1();$('k1s').textContent='Skor: 0/0';delete scores.k1;recap()};root.appendChild(r);
+}
+function buildK4(){$('k4').innerHTML=K4.map((q,i)=>`<div class="q"><div class="qt"><span class="no">${i+1}</span>${q[0]}</div><textarea class="ar" style="min-height:70px" placeholder="اُكْتُبْ…"></textarea><button class="sec" onclick="tg(this)">Lihat contoh jawaban</button><div class="reveal ar" style="color:var(--green)">${q[1]}</div></div>`).join('')}
+function buildK5(){$('k5').innerHTML=K5.map((q,i)=>`<div class="q"><div class="qt"><span class="no">${i+1}</span><span class="ar">${q[0]}</span></div><textarea style="min-height:80px" placeholder="Tulis analisismu: arti, mubtada', khabar, maf'ul…"></textarea><button class="sec" onclick="tg(this)">Lihat contoh analisis</button><div class="reveal">${q[1].split(' • ').map(x=>'• '+x).join('<br>')}</div></div>`).join('')}
+function countWords(){const t=$('k6txt').value.trim();$('wc').textContent=(t?t.split(/\s+/).length:0)+' kata';$('sc').textContent=(t?t.split(/[.!؟?۔]+/).filter(x=>x.trim()).length:0)+' kalimat'}
+function rubricCalc(){const v=[...document.querySelectorAll('.rubsel')].map(s=>+s.value);const sum=v.reduce((a,b)=>a+b,0);const p=Math.round(sum/(v.length*4)*100);
+  const o=$('rubOut');o.style.display='inline-block';o.textContent=`Nilai: ${p} — ${p>=86?'Sangat baik':p>=66?'Baik':p>=41?'Cukup':'Perlu bimbingan'}`}
+
+/* ===== evaluation ===== */
+function buildEval(){
+  $('evRes').style.display='none';
+  $('ev').innerHTML=EV.map((q,i)=>{
+    const qa=isAr(q.q)&&!/[a-z]{3}/i.test(q.q);
+    const qh=qa?`<span class="ar">${q.q}</span>`:q.q.replace(/([؀-ۿ][؀-ۿ\s…،؟ً-ْ:–]*[؀-ۿ…])/g,'<span class="ar" style="display:inline;font-size:1.3em">$1</span>');
+    return `<div class="q" data-i="${i}"><div class="qt"><span class="no">${i+1}</span>${qh}</div><div class="opts">${q.o.map((o,k)=>`<button class="opt${isAr(o)&&!/[a-z]{3}/i.test(o)?' ar':''}" data-k="${k}">${o}</button>`).join('')}</div><div class="fb"></div></div>`}).join('');
+  document.querySelectorAll('#ev .q').forEach(d=>d.querySelectorAll('.opt').forEach(b=>b.onclick=()=>{if(d.dataset.lock)return;d.querySelectorAll('.opt').forEach(x=>x.classList.remove('sel'));b.classList.add('sel')}))}
+function submitEval(){
+  let g=0,un=0;
+  document.querySelectorAll('#ev .q').forEach(d=>{
+    if(d.dataset.lock)return;const q=EV[+d.dataset.i];const sel=d.querySelector('.opt.sel');d.dataset.lock=1;
+    d.querySelectorAll('.opt').forEach(b=>{if(+b.dataset.k===q.a)b.classList.add('right')});
+    if(!sel){un++;d.querySelector('.fb').className='fb no';d.querySelector('.fb').textContent='Belum dijawab.'}
+    else if(+sel.dataset.k===q.a){g++;sel.classList.remove('sel')}
+    else{sel.classList.remove('sel');sel.classList.add('wrong')}});
+  const score=g*5;const p=score>=86?'Sangat baik — lanjutkan!':score>=66?'Baik — ulangi bagian yang masih keliru.':score>=41?'Cukup — pelajari kembali mufradat & tarkib.':'Perlu bimbingan — baca ulang materi dan coba lagi.';
+  const r=$('evRes');r.style.display='block';r.innerHTML=`<b>Nilai Bagian A: ${score}/100</b> (${g} benar dari 20${un?`, ${un} tidak dijawab`:''}).<br>${p}<br><small>Jawaban benar ditandai hijau, jawabanmu yang keliru ditandai merah.</small>`;
+  setScore('ev',g,20,'Evaluasi akhir (PG)');r.scrollIntoView({behavior:'smooth',block:'center'})}
+function resetEval(){buildEval();delete scores.ev;recap()}
+
+/* ===== nav highlight ===== */
+function navSpy(){const ids=[...document.querySelectorAll('#nav a')].map(a=>a.getAttribute('href').slice(1));let cur=ids[0];
+  ids.forEach(id=>{const e=$(id);if(e&&e.getBoundingClientRect().top<120)cur=id});
+  document.querySelectorAll('#nav a').forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+cur))}
+window.addEventListener('scroll',navSpy);
+
+/* ===== init ===== */
+buildCards();buildMatch('m1');
+buildMCQ('m2',M2,'m2s','M2 Kosakata keluarga');
+buildConj();buildVerbTable();buildReading();buildTF();buildQ2();
+buildK1();buildMCQ('k2',K2,'k2s','K2 Fi\'l mudhari\' (pilihan)');buildMCQ('k3',K3,'k3s','K3 Perbaikan kesalahan');
+buildK4();buildK5();buildEval();navSpy();
+if(synth&&synth.onvoiceschanged!==undefined)synth.onvoiceschanged=()=>{};
+</script>
+</body>
+</html>
